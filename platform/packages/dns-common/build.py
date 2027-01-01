@@ -37,6 +37,12 @@ def doh(res,page):
             raise ValueError('bootstrap '+key)
     if len(urls)!=31:
         raise ValueError(len(urls))
+    excluded={key for key,url in urls.items() if 'yandex' in (key+' '+url).lower()}
+    urls={key:url for key,url in urls.items() if key not in excluded}
+    parts='\n'.join(line for line in parts.splitlines() if not any("id: '"+key+"'" in line for key in excluded) and not re.search(r'^\s*yandex:',line))
+    parts=parts.replace("'dns4eu', 'yandex'", "'dns4eu'").replace(' и Яндекса','')
+    if re.search(r'yandex|яндекс|77[.]88[.]',parts,re.I):
+        raise ValueError('Excluded built-in DNS references remain')
     (res/'providers.json').write_text(json.dumps(urls))
     return page.replace('/* PROVIDERS */',parts)
 
@@ -54,6 +60,16 @@ def build(tool,out,android):
         config=config.replace(':5354',':5053').replace('dnscrypt_servers = true','dnscrypt_servers = false')
     for name in ('StressOzz-LICENSE','StressOzz-NOTICE'):
         shutil.copyfile(module/'licenses'/name,out/'licenses'/name)
+    # Reviewed licenses for the unchanged official binary, including MPL sources
+    # notice and resolver attribution. Missing audit material fails the build.
+    audit=here/'redist'
+    if not (audit/'DEPENDENCIES.json').is_file():
+        raise ValueError('DNS engine license audit required')
+    for path in audit.rglob('*'):
+        if path.is_file():
+            target=out/'licenses'/path.relative_to(audit)
+            target.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(path,target)
     (res/'page.js').write_text(page.replace('/* DNS CHECK */',(here/'probe.js').read_text()))
     network=sp.check_output(['go','list','-m','-f','{{.Dir}}','golang.org/x/net'],cwd=here,text=True).strip()
     shutil.copyfile(Path(network)/'LICENSE',out/'licenses/x-net')

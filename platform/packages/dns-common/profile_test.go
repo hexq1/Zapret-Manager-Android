@@ -5,6 +5,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"syscall"
 	"testing"
 )
 
@@ -50,7 +51,7 @@ func TestResolverProfile(t *testing.T) {
 	p.Servers = nil
 	p.Protocol = "all"
 	raw, e = profileTOML(p, records, profileTemplate, "/signed/resources")
-	if e != nil || !strings.Contains(string(raw), "server_names = []") || !strings.Contains(string(raw), "odoh_servers = false") {
+	if e != nil || !strings.Contains(string(raw), `server_names = ["dns","https"]`) || !strings.Contains(string(raw), "odoh_servers = false") {
 		t.Fatal("native automatic selection", e)
 	}
 	if _, e = decodeProfile([]byte(`{"protocol":"all","unexpected":true}`)); e == nil {
@@ -98,5 +99,54 @@ func TestResolverProfileTransaction(t *testing.T) {
 	}
 	if e := saveResolverConfig(dir, []byte("new profile"), validate); e == nil {
 		t.Fatal("followed symlink backup")
+	}
+}
+
+func TestResolverProfileRecovery(t *testing.T) {
+	dir := t.TempDir()
+	conf := filepath.Join(dir, "config.toml")
+	if e := os.WriteFile(conf, []byte("approved"), 0600); e != nil {
+		t.Fatal(e)
+	}
+	for _, name := range []string{"config.next", "previous.next"} {
+		if e := os.WriteFile(filepath.Join(dir, name), []byte("uncommitted"), 0600); e != nil {
+			t.Fatal(e)
+		}
+	}
+	rejected := func(string) error { return errors.New("native rejection") }
+	if e := saveResolverConfig(dir, []byte("bad"), rejected); e == nil {
+		t.Fatal("accepted invalid recovered write")
+	}
+	if b, _ := os.ReadFile(conf); string(b) != "approved" {
+		t.Fatal("promoted stale data")
+	}
+	if e := saveResolverConfig(dir, []byte("new"), func(string) error { return nil }); e != nil {
+		t.Fatal(e)
+	}
+	if b, _ := os.ReadFile(conf + ".previous"); string(b) != "approved" {
+		t.Fatal("backup lost")
+	}
+	lock, e := os.OpenFile(filepath.Join(dir, ".profile.lock"), os.O_RDWR, 0600)
+	if e != nil {
+		t.Fatal(e)
+	}
+	defer lock.Close()
+	if e = syscall.Flock(int(lock.Fd()), syscall.LOCK_EX|syscall.LOCK_NB); e != nil {
+		t.Fatal(e)
+	}
+	if e = saveResolverConfig(dir, []byte("racing"), func(string) error { return nil }); e == nil {
+		t.Fatal("concurrent write allowed")
+	}
+	if b, _ := os.ReadFile(conf); string(b) != "new" {
+		t.Fatal("modified while locked")
+	}
+	if e = syscall.Flock(int(lock.Fd()), syscall.LOCK_UN); e != nil {
+		t.Fatal(e)
+	}
+	if e = os.Symlink(conf, filepath.Join(dir, "config.next")); e != nil {
+		t.Fatal(e)
+	}
+	if e = saveResolverConfig(dir, []byte("symlink"), func(string) error { return nil }); e == nil {
+		t.Fatal("followed temporary symlink")
 	}
 }

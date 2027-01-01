@@ -1,0 +1,9 @@
+Independent Android adaptation by hexq1, 2026.
+StressOzz/Zapret-Manager 40d5936, Apache-2.0. Modified LuCI strategy view,
+common dialogs, catalog processing and Android service bindings.
+Flowseal/zapret-discord-youtube 88eb5d4, MIT. Selected lists and fake files.
+bol-van/zapret 5fa754d, MIT. Android nfqws from standalone/tools/build-zapret.sh.
+Android process and firewall scripts adapted from standalone, separate package chain.
+See included notices and licenses. No endorsement by upstream authors.
+For v8 the original TLS sample tls_clienthello_4pda_to.bin is also bundled
+as 4pda.bin, following Zapret-Manager.sh line 773, without data changes.

@@ -62,6 +62,7 @@ func profileMetadata(raw []byte) (resolverProfile, bool) {
 	return resolverProfile{}, false
 }
 func profileTOML(p resolverProfile, records []resolverRecord, template, resources string) ([]byte, error) {
+	records = filteredCatalog(records)
 	if len(p.Servers) > 64 || len(p.Relays) > 8 || !filepath.IsAbs(resources) {
 		return nil, os.ErrInvalid
 	}
@@ -133,7 +134,15 @@ func profileTOML(p resolverProfile, records []resolverRecord, template, resource
 		return nil, errors.New("Нет серверов для выбранного профиля")
 	}
 	meta, _ := json.Marshal(p)
-	config := profilePrefix + string(meta) + "\nserver_names = " + quotedList(p.Servers) + "\nlb_strategy = " + strconv.Quote(p.Strategy) + "\n" + template
+	names := p.Servers
+	if len(names) == 0 {
+		// An empty native server_names would include excluded presets again.
+		// Recompute the allowed automatic pool from each verified catalogue.
+		for _, target := range targets {
+			names = append(names, target.Name)
+		}
+	}
+	config := profilePrefix + string(meta) + "\nserver_names = " + quotedList(names) + "\nlb_strategy = " + strconv.Quote(p.Strategy) + "\n" + template
 	replacements := map[string]string{"listen_addresses = []": "listen_addresses = ['127.0.0.1:5354', '[::1]:5354']", "ipv6_servers = true": "ipv6_servers = " + strconv.FormatBool(p.IPv6), "dnscrypt_servers = true": "dnscrypt_servers = " + strconv.FormatBool(p.Protocol == "all" || p.Protocol == "DNSCrypt"), "doh_servers = true": "doh_servers = " + strconv.FormatBool(p.Protocol == "all" || p.Protocol == "DoH"), "odoh_servers = true": "odoh_servers = " + strconv.FormatBool(len(relays["oDoH target"]) > 0 && (p.Protocol == "all" || p.Protocol == "oDoH target")), "require_dnssec = false": "require_dnssec = " + strconv.FormatBool(p.DNSSEC), "require_nolog = false": "require_nolog = " + strconv.FormatBool(p.NoLog), "require_nofilter = false": "require_nofilter = " + strconv.FormatBool(p.NoFilter)}
 	for old, next := range replacements {
 		if strings.Count(config, "\n"+old+"\n") != 1 {
@@ -178,7 +187,42 @@ func saveResolverConfig(dir string, raw []byte, validate func(string) error) err
 			return e
 		}
 	}
-	// Exclusivity is also enforced by the manager; temporary paths are never followed.
+	// Direct adapters may also be invoked outside the manager. Serialize recovery
+	// and writes before removing private remnants left by SIGKILL.
+	lock, e := root.OpenFile(".profile.lock", os.O_CREATE|os.O_RDWR|syscall.O_NOFOLLOW, 0600)
+	if e != nil {
+		return e
+	}
+	defer lock.Close()
+	st, e := lock.Stat()
+	if e != nil {
+		return e
+	}
+	owner, ok := st.Sys().(*syscall.Stat_t)
+	if !ok || !st.Mode().IsRegular() || st.Mode().Perm()&0077 != 0 || owner.Uid != uint32(os.Geteuid()) || owner.Nlink != 1 {
+		return os.ErrInvalid
+	}
+	if e = syscall.Flock(int(lock.Fd()), syscall.LOCK_EX|syscall.LOCK_NB); e != nil {
+		return e
+	}
+	for _, name := range []string{"config.next", "previous.next"} {
+		st, e := root.Lstat(name)
+		if errors.Is(e, os.ErrNotExist) {
+			continue
+		}
+		if e != nil {
+			return e
+		}
+		owner, ok := st.Sys().(*syscall.Stat_t)
+		if !ok || !st.Mode().IsRegular() || st.Mode().Perm()&0077 != 0 || owner.Uid != uint32(os.Geteuid()) || owner.Nlink != 1 {
+			return os.ErrInvalid
+		}
+		if e = root.Remove(name); e != nil {
+			return e
+		}
+	}
+	// The current config is replaced only after native validation. A recovered
+	// temporary file is discarded, never treated as an approved configuration.
 	f, e := root.OpenFile("config.next", os.O_CREATE|os.O_EXCL|os.O_WRONLY|syscall.O_NOFOLLOW, 0600)
 	if e != nil {
 		return e

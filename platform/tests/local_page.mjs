@@ -151,7 +151,8 @@ try {
      if(meta.ID==='doh'){
        const select=page.getByLabel('Сервер DoH');
        await select.selectOption('google');
-       assert.equal(await select.locator('option').count(),31);
+       assert.equal(await select.locator('option').count(),28);
+       assert(!/yandex|яндекс|77\.88\./i.test(await page.content()));
        assert.equal(await page.getByLabel('IP-адрес сервера').inputValue(),'8.8.8.8');
      }else{
        const bytes=Buffer.concat([Buffer.from([2]),Buffer.alloc(8),Buffer.from('\x09192.0.2.1\0\x0fexample.invalid\x0a/dns-query')]);
@@ -160,6 +161,14 @@ try {
      await page.getByRole('button',{name:'Сохранить',exact:true}).first().click();
      await page.getByText(/^Сохран(ено|ён сервер)/).first().waitFor();
      assert(JSON.parse(rpc('config')).configured);
+     if(meta.ID==='doh'){
+       const addr=Buffer.from('192.0.2.1:443'),host=Buffer.from('example.invalid'),path=Buffer.from('/dns-query');
+       const bytes=Buffer.concat([Buffer.from([2]),Buffer.alloc(8),Buffer.from([addr.length]),addr,Buffer.from([0,host.length]),host,Buffer.from([path.length]),path]);
+       await page.getByLabel('Свой DNS stamp').fill('sdns://'+bytes.toString('base64url'));
+       await page.getByRole('button',{name:'Сохранить',exact:true}).first().click();
+       await page.waitForFunction(()=>document.body.innerText.includes('Сохранено. Адрес сервера — 192.0.2.1'));
+       assert.equal(JSON.parse(rpc('config')).url,'https://example.invalid/dns-query');
+     }
      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
      assert.deepEqual(errors,[]);
      assert.equal(queries,0);

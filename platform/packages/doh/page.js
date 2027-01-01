@@ -15,6 +15,7 @@ export default async function mount(api){
     const ip=E('input',{placeholder:'IP-адрес сервера','aria-label':'IP-адрес сервера',spellcheck:'false'});
     const url=E('p',{'class':'zm-hint',style:'overflow-wrap:anywhere'});
     const note=E('p',{'class':'zm-hint'});
+    const manual=E('textarea',{'aria-label':'Свой DNS stamp',placeholder:'sdns://…',spellcheck:'false'});
     function draw(){
         const p=prov(name.value);
         url.textContent=p.url;
@@ -30,11 +31,12 @@ export default async function mount(api){
     const save=E('button',{'class':'cbi-button cbi-button-positive',click:async()=>{
         save.disabled=name.disabled=ip.disabled=true;
         try{
-            const r=await api.call('save',name.value,ip.value.trim());
+            const r=manual.value.trim()?await api.call('save',manual.value.trim()):await api.call('save',name.value,ip.value.trim());
             if(!r.error)Object.assign(state,r);
             note.textContent=r.error||'Сохранено. Адрес сервера — '+r.ip;
         }finally{save.disabled=name.disabled=ip.disabled=false}
     }},'Сохранить');
     return card('DNS over HTTPS',E('p',{'class':'zm-hint'},'Локальный порт 5053. Системный DNS не меняется. Для правки остановите пакет.'),
-        row('Провайдер',name),url,row('IP',ip),note,save,diagnostics());
+        row('Провайдер',name),url,row('IP',ip),note,
+        row('Свой DNS stamp',manual),E('p',{'class':'zm-hint'},'Необязательно: DoH stamp для пользовательского сервера. Если поле заполнено, используется он.'),save,diagnostics());
 }

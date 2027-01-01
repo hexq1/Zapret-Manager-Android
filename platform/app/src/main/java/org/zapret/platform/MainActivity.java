@@ -145,14 +145,49 @@ public final class MainActivity extends Activity {
         }finally{process.destroy();}
     }
     private Object root(JSONObject q)throws Exception{return root(q,Collections.emptyList());}
-    private static HttpsURLConnection open(String url)throws Exception{
-        if(!url.startsWith("https://"))throw new IOException("Требуется HTTPS");
-        HttpsURLConnection c=(HttpsURLConnection)new URL(url).openConnection();
-        c.setInstanceFollowRedirects(false);
-        c.setConnectTimeout(12000);
-        c.setReadTimeout(30000);
-        if(c.getResponseCode()!=200){int status=c.getResponseCode();c.disconnect();throw new IOException("HTTP "+status);}
-        return c;
+    private static HttpsURLConnection open(String address)throws Exception{
+        URL url=new URL(address);
+        for(int hop=0;hop<6;hop++){
+            if(!"https".equals(url.getProtocol())||url.getUserInfo()!=null||url.getRef()!=null)
+                throw new IOException("Требуется HTTPS без данных входа");
+            HttpsURLConnection c=(HttpsURLConnection)url.openConnection();
+            c.setInstanceFollowRedirects(false);c.setConnectTimeout(12000);c.setReadTimeout(30000);
+            final int code;
+            try{code=c.getResponseCode();}catch(Exception e){c.disconnect();throw e;}
+            if(code==200)return c;
+            String location=c.getHeaderField("Location");c.disconnect();
+            if((code==301||code==302||code==303||code==307||code==308)&&location!=null){url=new URL(url,location);continue;}
+            throw new IOException("HTTP "+code);
+        }
+        throw new IOException("Слишком много перенаправлений HTTPS");
+    }
+    private Object signedCatalog(String address)throws Exception{
+        String body;
+        try{
+            HttpsURLConnection net=open(address);
+            try{body=text(net.getInputStream(),512<<10);}finally{net.disconnect();}
+        }catch(IOException offline){
+            try{return root(new JSONObject().put("Op","catalog_cached").put("URL",address));}
+            catch(Exception missing){throw new IOException("Каталог недоступен: "+offline.getMessage()+". "+missing.getMessage());}
+        }
+        // Signature failures do not silently fall back to a cached document.
+        return root(new JSONObject().put("Op","catalog_verify").put("URL",address).put("Text",body));
+    }
+    private Object trustCatalog(JSONObject q)throws Exception{
+        final String address=q.getString("URL"),key=q.getString("Text"),channel=q.getString("Mode");
+        if(!key.matches("[0-9a-f]{64}"))throw new IOException("Требуется открытый ключ Ed25519 из 64 hex-символов");
+        CompletableFuture<Boolean> answer=new CompletableFuture<>();
+        runOnUiThread(()->new AlertDialog.Builder(this).setTitle("Доверять каталогу?")
+            .setMessage(address+"\nКанал: "+channel+"\nОткрытый ключ Ed25519\n"+key+"\nСверьте ключ с независимым источником.")
+            .setPositiveButton("Доверять",(d,b)->answer.complete(true))
+            .setNegativeButton("Отмена",(d,b)->answer.complete(false)).setOnCancelListener(d->answer.complete(false)).show());
+        if(!answer.get())throw new IOException("Добавление источника отменено");
+        return root(new JSONObject().put("Op","catalog_trust").put("URL",address).put("Text",key).put("Mode",channel));
+    }
+    private static String fileSHA(File f)throws Exception{
+        java.security.MessageDigest d=java.security.MessageDigest.getInstance("SHA-256");
+        try(InputStream in=new FileInputStream(f)){byte[] b=new byte[65536];int n;while((n=in.read(b))!=-1)d.update(b,0,n);}
+        StringBuilder out=new StringBuilder();for(byte b:d.digest())out.append(String.format(Locale.ROOT,"%02x",b&255));return out.toString();
     }
     private Object install(List<Uri> uris,JSONArray remote)throws Exception{
         List<File> files=new ArrayList<>();
@@ -174,6 +209,11 @@ public final class MainActivity extends Activity {
                         if(!sha.matches("[0-9a-f]{64}")||item.getInt("Revision")<1||item.getString("ID").isEmpty())
                             throw new IOException("Некорректная запись каталога");
                         a.put("SHA256",sha).put("ID",item.getString("ID")).put("Revision",item.getInt("Revision"));
+                        File saved=new File(getFilesDir(),"package-cache/"+sha+".zip");
+                        if(saved.isFile()&&saved.length()<=(128L<<20)&&sha.equals(fileSHA(saved))){
+                            left-=saved.length();if(left<0)throw new IOException("Превышен размер пакетов");
+                            Files.copy(saved.toPath(),out);entries.put(a.put("Size",saved.length()));continue;
+                        }
                         net=open(item.getString("URL"));
                     }
                     try(InputStream in=net==null?getContentResolver().openInputStream(uris.get(i)):net.getInputStream()){
@@ -192,6 +232,14 @@ public final class MainActivity extends Activity {
                 String hash=p.getString("SHA256"), key=p.getString("Publisher");
                 entries.getJSONObject(i).put("SHA256",hash).put("ID",p.getString("ID"));
                 approved.put(hash,key);
+                if(remote!=null){
+                    File cache=new File(getFilesDir(),"package-cache");if(!cache.isDirectory()&&!cache.mkdirs())throw new IOException("Не удалось создать кеш пакетов");
+                    File saved=new File(cache,hash+".zip");
+                    if(!saved.isFile()||!hash.equals(fileSHA(saved))){File next=File.createTempFile("verified-",".next",cache);
+                        try{Files.copy(files.get(i).toPath(),next.toPath(),java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+                            if(!next.renameTo(saved))throw new IOException("Не удалось сохранить проверенный ZIP");
+                        }finally{next.delete();}}
+                }
                 details.append("\n").append(p.optString("Name",p.getString("ID"))).append(" (").append(p.getString("ID")).append(") · ").append(p.getInt("Revision"))
                     .append("\nEd25519\n").append(key).append("\n");
             }
@@ -272,10 +320,12 @@ public final class MainActivity extends Activity {
                 JSONObject q=new JSONObject(json);
                 switch(q.getString("Op")){
                     case "telegram":return openTelegram(q);
-                    case "catalog":
-                        HttpsURLConnection net=open(q.getString("URL"));
-                        try{return new JSONArray(text(net.getInputStream(),512<<10));}finally{net.disconnect();}
-                    case "remote":return install(null,q.getJSONArray("Items"));
+                    case "catalog":return signedCatalog(q.getString("URL"));
+                    case "catalog_trust":return trustCatalog(q);
+                    case "remote":
+                        JSONArray plan=(JSONArray)root(new JSONObject().put("Op","catalog_plan").put("URL",q.getString("Source"))
+                            .put("Text",q.getJSONArray("Items").toString()));
+                        return install(null,plan);
                     case "about":return text(getAssets().open("notice.txt"),32768);
                     case "capabilities":case "activity":case "snapshot":case "start":case "stop":case "restart":case "switch":
                     case "remove":case "rollback":case "diagnose":case "configure":

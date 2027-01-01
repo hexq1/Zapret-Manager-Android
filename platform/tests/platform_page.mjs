@@ -19,15 +19,26 @@ try {
     return r.fulfill({path:assets+'/'+name});
   });
   const libs=[];
+  let recovery=true;
   let unavailable=true;
   const inventory={Interfaces:{swlan0:'Wi-Fi',rndis0:'USB','bt-pan':'Bluetooth'},
     Clients:[{Interface:'swlan0',MAC:'02:00:00:00:00:01',Addresses:['192.0.2.2','2001:db8::2']}],
     Selected:[],Hardware:'on',BPF:'unknown'};
   await page.exposeFunction('backend',q=>{
+    if(section==='recovery'){
+      if(q.Op==='stop'){
+        assert.equal(q.ID,'forkozz');recovery=false;return {result:true};
+      }
+      assert.equal(q.Op,'snapshot');
+      return {result:{sdk:37,abi:'arm64-v8a',api:1,memory:'',load:'',errors:{},conflicts:{},desired:{},
+        recovery:recovery?'TUN timeout':'',pending:recovery?['forkozz']:[],
+        status:{forkozz:'needs_config'},config:{Settings:{forkozz:{Hour:-1,Auto:false}}},packages:{
+          forkozz:{Hash:'a'.repeat(64),Meta:{Name:'Forkozz',Version:'test',Pages:[{Title:'Forkozz'}]}}}}};
+    }
     if(section==='dashboard'&&q.Op==='catalog'){
       assert.equal(q.URL,'https://packages.invalid/releases/catalog.json');
-      return {result:[{ID:'test',Name:'Пробный пакет',Description:'Описание',Revision:1,Version:'1.0',
-        URL:'test.zip',SHA256:'e'.repeat(64)}]};
+      return {result:{Items:[{ID:'test',Name:'Пробный пакет',Description:'Описание',Revision:1,Version:'1.0',
+        URL:'test.zip',SHA256:'e'.repeat(64)}],Source:q.URL,Channel:'dev',Sequence:1,Cached:false,Expired:false}};
     }
     if(section==='dashboard'&&q.Op==='snapshot')return {result:{
       sdk:37,abi:'arm64-v8a',api:1,memory:'MemTotal: 1048576 kB\nMemAvailable: 524288 kB',
@@ -80,6 +91,15 @@ try {
   },theme);
   const click=name=>page.getByRole('button',{name,exact:true}).first().click();
   const fit=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  if(section==='recovery'){
+    await page.goto('https://manager.android.local/index.html#/dashboard');
+    await page.getByText(/Восстановление не завершено: TUN timeout/).waitFor();
+    await click('Остановить');
+    await page.waitForFunction(()=>!document.body.innerText.includes('Восстановление не завершено'));
+    assert.equal(await page.getByRole('button',{name:'Остановить',exact:true}).count(),0);
+    await fit();assert.deepEqual(errors,[]);
+    await page.close();continue;
+  }
   if(section==='dashboard'){
     await page.goto('https://manager.android.local/index.html#/dashboard');
     const view=page.locator('.zm-wrap').last();
@@ -111,8 +131,8 @@ try {
     };
     await navigate('packages');
     await click('Каталог');
-    assert.equal(await view.getByRole('button',{name:'Обновить каталог'}).count(),0);
-    await view.getByRole('link',{name:'Указать HTTPS-адрес каталога'}).click();
+    assert.equal(await view.getByRole('button',{name:'Обновить каталог'}).count(),1);
+    await navigate('settings');
     const url=page.getByLabel('Адрес каталога');
     await url.fill('https://packages.invalid/releases/catalog.json');
     await click('Сохранить');

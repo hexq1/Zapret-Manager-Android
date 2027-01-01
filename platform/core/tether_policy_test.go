@@ -31,7 +31,7 @@ func prepareTransit(i tetherInventory, c transitCapabilities) transitLease {
 	if i.Hardware != "off" || i.BPF != "off" || i.Warning != "" {
 		return nil
 	}
-	targets := i.resolveSelection()
+	targets := i.ResolveSelection()
 	if !slices.Equal(i.Resolved, targets) {
 		return nil
 	}
@@ -78,7 +78,7 @@ func TestTransitBoundaries(t *testing.T) {
 	for _, client := range i.Clients {
 		i.Selected = append(i.Selected, clientKey{Interface: client.Interface, MAC: client.MAC})
 	}
-	i.Resolved = i.resolveSelection()
+	i.Resolved = i.ResolveSelection()
 	lease := prepareTransit(i, caps)
 	if len(lease) != 4 {
 		t.Fatal(lease)
@@ -142,7 +142,7 @@ func TestTransitBoundaries(t *testing.T) {
 	next := parseTethering(tetherFixture, neighborsFixture+"\n2001:db8::3 dev swlan0 lladdr 02:00:00:00:00:02 REACHABLE")
 	next.BPF, next.Hardware, next.Selected = "off", "off", i.Selected
 	next.Clients[2].Addresses = []string{"192.0.2.2", "2001:db8::3"}
-	next.Resolved = next.resolveSelection()
+	next.Resolved = next.ResolveSelection()
 	packet := transitPacket{clientKey{"swlan0", "02:00:00:00:00:02", "2001:db8::2"}, netip.MustParseAddrPort("[2001:db8::1]:53"), "tcp", true}
 	if lease.classify(next, caps, packet) != "unmanaged" {
 		t.Fatal("expired address")

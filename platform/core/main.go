@@ -25,15 +25,15 @@ func (m *Manager) phase(id, phase string) {
 }
 
 type Request struct {
-	Op, ID, Method, Mode, Text string
-	Values, Approve            Fields
-	Auto                       bool
-	Hour                       int
-	Args                       []string
-	Hash                       string
-	Page                       int
-	Archives                   []Archive
-	Backup                     Config
+	Op, ID, Method, Mode, Text, URL string
+	Values, Approve                 Fields
+	Auto                            bool
+	Hour                            int
+	Args                            []string
+	Hash                            string
+	Page                            int
+	Archives                        []Archive
+	Backup                          Config
 }
 
 func (m *Manager) snapshot() any {
@@ -74,7 +74,7 @@ func (m *Manager) snapshot() any {
 	if st, e := os.Stat(m.Root + "/tick"); e == nil && time.Since(st.ModTime()) < 150*time.Second {
 		scheduler = st.ModTime().Format(time.RFC3339)
 	}
-	return map[string]any{"warnings": m.warnings(status), "scheduler": scheduler, "timezone": time.Local.String(), "api": 1, "sdk": m.SDK, "abi": m.ABI, "packages": m.Active, "rollback": versions, "config": m.Config, "desired": m.Desired, "status": status, "errors": m.Errors, "conflicts": issues, "owners": owners, "logs": string(logs), "memory": string(mem), "load": string(load), "time": time.Now().Format(time.RFC3339)}
+	return map[string]any{"recovery": m.RecoveryError, "pending": sorted(m.Pending), "warnings": m.warnings(status), "scheduler": scheduler, "timezone": time.Local.String(), "api": 1, "sdk": m.SDK, "abi": m.ABI, "packages": m.Active, "rollback": versions, "config": m.Config, "desired": m.Desired, "status": status, "errors": m.Errors, "conflicts": issues, "owners": owners, "logs": string(logs), "memory": string(mem), "load": string(load), "time": time.Now().Format(time.RFC3339)}
 }
 func (m *Manager) dispatch(q Request, input io.Reader) any {
 	id := q.ID
@@ -226,6 +226,9 @@ func (m *Manager) dispatch(q Request, input io.Reader) any {
 }
 func (m *Manager) transaction(q Request, input io.Reader) (res any) {
 	mkdir(m.Root)
+	if slices.Contains([]string{"catalog_verify", "catalog_cached", "catalog_plan", "catalog_trust"}, q.Op) {
+		return m.catalogRequest(q)
+	}
 	if q.Op == "capabilities" {
 		return m.capabilities()
 	}
@@ -255,10 +258,17 @@ func (m *Manager) transaction(q Request, input io.Reader) (res any) {
 	check(syscall.Flock(int(lock.Fd()), syscall.LOCK_EX))
 	defer os.Remove(m.Root + "/activity")
 	m.load()
+	m.RecoveryError = ""
 	if q.Op == "boot" {
 		m.Pending = nil
-	} else {
-		m.recover()
+	} else if q.Op != "stop" {
+		if err := attempt(m.recover); err != nil {
+			// Keep the journal for a later retry, but allow inspection and
+			// explicit stop. Mutations still require successful recovery.
+			m.RecoveryError = err.Error()
+			m.log("recovery failed: " + m.RecoveryError)
+			require(slices.Contains([]string{"snapshot", "backup", "page", "diagnose"}, q.Op), "recovery: %v", err)
+		}
 	}
 	if q.Op != "snapshot" && q.Op != "tick" {
 		m.log("request " + q.Op + " " + q.ID)

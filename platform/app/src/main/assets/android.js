@@ -2,6 +2,9 @@
 root=document.getElementById('zmw-root');
 const base=ROUTES.slice(), pending=new Map(), busyBar=E('div',{id:'progress',hidden:''});
 document.body.appendChild(busyBar);
+const DEFAULT_CATALOG='https://raw.githubusercontent.com/hexq1/Zapret-Manager-Android-Packages/main/channels/dev.json';
+const selectedCatalog=()=>sget('catalog')||DEFAULT_CATALOG;
+let catalogInfo;
 let n=0, state, catalog=[], busy=false, tab='installed', structure='';
 const labels={editor:'Редактор',busy:'Фоновая операция',running:'Работает',stopped:'Остановлен',needs_config:'Требуется настройка',
   conflict:'Конфликт',error:'Ошибка',installed:'Установлен',missing:'Не установлен'};
@@ -86,9 +89,9 @@ function controls(id){
   if(state.status[id]==='busy')return para('Дождитесь завершения операции или отмените её на странице пакета.');
   const send=Op=>perform({Op,ID:id});
   if(state.status[id]==='running')return actions(btn('Остановить',()=>send('stop'),'negative'),btn('Перезапустить',()=>send('restart')));
-  if(state.conflicts[id])return actions(btn('Переключить',()=>confirmOp('Переключить компонент?', 'Остановятся конфликтующие компоненты '+state.conflicts[id],{Op:'switch',ID:id}),'positive'));
-  if(state.status[id]==='needs_config')return currentRoute()===path(id)?para('Заполните обязательные поля.'):link(path(id),'Настроить','gear');
-  return actions(btn('Запустить',()=>send('start'),'positive'),state.desired[id]?btn('Остановить',()=>send('stop')):null);
+  if(state.conflicts[id])return actions(btn('Переключить',()=>confirmOp('Переключить компонент?', 'Остановятся конфликтующие компоненты '+state.conflicts[id],{Op:'switch',ID:id}),'positive'),state.desired[id]||state.pending?.includes(id)?btn('Остановить',()=>send('stop')):null);
+  if(state.status[id]==='needs_config'&&!state.pending?.includes(id))return currentRoute()===path(id)?para('Заполните обязательные поля.'):link(path(id),'Настроить','gear');
+  return actions(btn('Запустить',()=>send('start'),'positive'),state.desired[id]||state.pending?.includes(id)?btn('Остановить',()=>send('stop')):null);
 }
 function summary(id){
   return [row(link(path(id),meta(id).Name,ROUTE_BY_ID[path(id)].icon),badge(meta(id).EditorOnly&&state.status[id]==='stopped'?'editor':state.status[id])),
@@ -335,8 +338,8 @@ function resolve(item){
   return [...plan.values()];
 }
 function remote(item){
-  try{const Items=resolve(item);
-    confirmOp('Загрузить из каталога?',Items.map(p=>p.ID+' · '+p.Version).join('\n'),{Op:'remote',Items});
+  try{if(catalogInfo?.Expired)throw Error('Каталог устарел. Сначала обновите его.');const Items=resolve(item);
+    confirmOp('Загрузить из каталога?',Items.map(p=>p.ID+' · '+p.Version).join('\n'),{Op:'remote',Source:selectedCatalog(),Items});
   }catch(e){toast(e.message,'error')}
 }
 function catalogAddress(value,base){
@@ -366,16 +369,17 @@ function validatedCatalog(entries,base){
   });
 }
 function packages(){
-  const address=sget('catalog');
+  const address=selectedCatalog();
   let source;
   if(address)try{source=catalogAddress(address)}catch{}
   const installedTab=tab==='installed';
   const tabs=E('div',{class:'zm-seg'},[['installed','Установленные'],['catalog','Каталог'],['updates','Обновления']].map(([k,title])=>
     E('button',{class:'zm-seg-item'+(tab===k?' zm-active':''),click:()=>{tab=k;render()}},[title])));
   const rows=catalog.filter(p=>tab==='catalog'||installedRelease(p.ID)&&p.Revision>meta(p.ID).Revision);
+  const provenance=catalogInfo?para((catalogInfo.Channel==='dev'?'Dev · экспериментальные компоненты. ':'')+(catalogInfo.Cached?'Проверенная офлайн-копия. ':'Подпись каталога проверена. ')+(catalogInfo.Expired?'Срок истёк: обновите каталог.':'')):null;
   return [card('Управление пакетами',tabs,actions(btn('Установить ZIP',()=>perform({pick:11}),'positive'),
     installedTab||!source?null:btn('Обновить каталог',()=>perform({Op:'catalog',URL:source}))),
-    installedTab?para('Можно выбрать несколько ZIP вместе с зависимостями.'):link('settings',source?new URL(source).hostname:'Указать HTTPS-адрес каталога','gear')),
+    provenance,installedTab?para('Можно выбрать несколько ZIP вместе с зависимостями.'):link('settings',source?new URL(source).hostname:'Указать HTTPS-адрес каталога','gear')),
     installedTab?(packageIds().length?packageIds().map(installed):card('Установленные',para('Нет установленных пакетов.'))):
     rows.length?rows.map(p=>card(p.Name+' · '+p.Version,para(p.Description),badge(installedRelease(p.ID)?'installed':'missing'),
       installedRelease(p.ID)&&p.Revision<meta(p.ID).Revision?para('Установлена более новая версия.'):actions(btn(!installedRelease(p.ID)?'Установить':p.Revision===meta(p.ID).Revision?'Переустановить':'Обновить',()=>remote(p),'positive')))):
@@ -537,13 +541,21 @@ function libraryPage(){
   return [area];
 }
 function settings(){
-  const url=E('input',{type:'url',placeholder:'https://…/catalog.json'});url.value=sget('catalog')||'';
-  return [card('Источник пакетов',field('Адрес каталога',url),btn('Сохранить',()=>{
+  const url=E('input',{type:'url',placeholder:'https://…/catalog.json','aria-label':'Адрес каталога'});url.value=selectedCatalog();
+  const channel=E('select',{'aria-label':'Канал компонентов'},['dev','beta','stable'].map(v=>E('option',{value:v},v==='dev'?'Dev · экспериментальные':v==='beta'?'Beta':'Stable')));
+  channel.value=url.value.endsWith('/beta.json')?'beta':url.value.endsWith('/stable.json')?'stable':'dev';
+  channel.onchange=()=>{url.value=DEFAULT_CATALOG.replace('/dev.json','/'+channel.value+'.json')};
+  const key=E('input',{type:'text','aria-label':'Открытый ключ каталога',placeholder:'Ed25519 · 64 hex-символа',spellcheck:'false'});
+  return [card('Источник пакетов',field('Канал',channel),field('Адрес каталога',url),E('details',{},[E('summary',{},'Дополнительный доверенный источник'),para('Только открытый ключ Ed25519. Приватный ключ не вводите. Для стандартного каталога ключ уже встроен.'),key]),btn('Сохранить',async()=>{
     let address=url.value.trim();
     if(address)try{address=catalogAddress(address)}catch(e){toast(e.message,'error');return}
+    if(key.value.trim()){
+      try{await rpc({Op:'catalog_trust',URL:address,Mode:channel.value,Text:key.value.trim().toLowerCase()});key.value=''}
+      catch(e){toast(e.message,'error');return}
+    }
     sset('catalog',address||null,true);
     if((sget('catalog')||'')!==address)return toast('Не удалось сохранить адрес','error');
-    url.value=address;catalog=[];toast(address?'Адрес сохранён':'Адрес удалён');
+    url.value=selectedCatalog();catalog=[];catalogInfo=null;toast(address?'Адрес сохранён':'Стандартный адрес восстановлен');
   },'positive')),card('Оформление',actions(btn('Тема оформления',toggleTheme),btn('Как в системе',()=>setTheme('auto')))),
   card('О приложении',para('Zapret Manager Android · 1.0-dev\nAndroid — hexq1\nWeb UI 5.153 — StressOzz'),btn('Лицензия и авторство',()=>perform({Op:'about'})))];
 }
@@ -573,6 +585,7 @@ function overview(ids){
     stat('Службы запущены',started+' из '+services.length),
     stat('Редакторы',String(ids.length-services.length)),
     stat('Занято памяти',ram?ram.percent+'%':'Нет данных')]),
+    state.recovery?para('Восстановление не завершено: '+state.recovery+'. Остановите проблемный компонент, чтобы отменить незавершённое восстановление.','fault'):null,
     row('Android','SDK '+state.sdk+' · '+state.abi),
     row('Планировщик',state.scheduler?'Последний запуск · '+localTime(state.scheduler):'Нет свежих данных'),
     actions(btn('Обновить',()=>route(true)),link('monitor','Монитор','activity'))),
@@ -658,9 +671,10 @@ async function perform(q){
   try{
     const result=await rpc(q);
     if(q.Op==='catalog'){
-      const validated=validatedCatalog(result,q.URL);
-      if(!sget('catalog')||q.URL!==catalogAddress(sget('catalog')))return;
-      catalog=validated;render();toast('Пакетов в каталоге · '+result.length);return;
+      if(!result||!Array.isArray(result.Items))throw Error('Требуется подписанный каталог');
+      const validated=validatedCatalog(result.Items,q.URL);
+      if(q.URL!==catalogAddress(selectedCatalog()))return;
+      catalog=validated;catalogInfo=result;render();toast((result.Cached?'Проверенная офлайн-копия · ':'Проверенная подпись · ')+validated.length+' пакетов');return;
     }
     if(['about','rpc','diagnose'].includes(q.Op)){
       popup(q.Method||q.ID||'StressOzz',pre(q.Op==='diagnose'?'Подпись и файлы проверены · '+labels[result]:result));return;

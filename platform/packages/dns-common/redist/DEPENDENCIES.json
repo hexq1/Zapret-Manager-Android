@@ -1,0 +1,532 @@
+{
+  "archive": "dnscrypt-proxy-android_arm64-2.1.22.zip",
+  "archiveSHA256": "fd1a69c0f25ed7318a9791de446930133e3ca498e9453707e5bb33950f01ffe1",
+  "binarySHA256": "9cf93a97ed1e1131996ccc7a8c27cb254e2765bf6a478fce1fa98493078268b7",
+  "commit": "83bf82e4bbf65394ebb69cd0d1342d0714ce1842",
+  "dependencies": [
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-3-Clause",
+        "Copyright/NOTICE"
+      ],
+      "module": "codeberg.org/miekg/dns",
+      "noticeFiles": [
+        "engine/codeberg.org/miekg/dns/COPYRIGHT",
+        "engine/codeberg.org/miekg/dns/LICENSE"
+      ],
+      "version": "v0.6.134"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/BurntSushi/toml",
+      "noticeFiles": [
+        "engine/github.com/BurntSushi/toml/COPYING"
+      ],
+      "version": "v1.6.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/VividCortex/ewma",
+      "noticeFiles": [
+        "engine/github.com/VividCortex/ewma/LICENSE"
+      ],
+      "version": "v1.2.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "module": "github.com/cloudflare/circl",
+      "noticeFiles": [
+        "engine/github.com/cloudflare/circl/LICENSE"
+      ],
+      "version": "v1.6.5"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-2-Clause"
+      ],
+      "module": "github.com/dchest/safefile",
+      "noticeFiles": [
+        "engine/github.com/dchest/safefile/LICENSE"
+      ],
+      "version": "v0.0.0-20151022103144-855e8d98f185"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "module": "github.com/fsnotify/fsnotify",
+      "noticeFiles": [
+        "engine/github.com/fsnotify/fsnotify/LICENSE"
+      ],
+      "version": "v1.10.1"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-2-Clause"
+      ],
+      "module": "github.com/gorilla/websocket",
+      "noticeFiles": [
+        "engine/github.com/gorilla/websocket/LICENSE"
+      ],
+      "version": "v1.5.3"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MPL-2.0"
+      ],
+      "module": "github.com/hashicorp/go-immutable-radix/v2",
+      "noticeFiles": [
+        "engine/github.com/hashicorp/go-immutable-radix/v2/LICENSE"
+      ],
+      "version": "v2.1.0"
+    },
+    {
+      "declared": "indirect",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/hashicorp/go-syslog",
+      "noticeFiles": [
+        "engine/github.com/hashicorp/go-syslog/LICENSE"
+      ],
+      "version": "v1.0.1"
+    },
+    {
+      "declared": "indirect",
+      "licenses": [
+        "BSD-3-Clause",
+        "MPL-2.0"
+      ],
+      "module": "github.com/hashicorp/golang-lru/v2",
+      "noticeFiles": [
+        "engine/github.com/hashicorp/golang-lru/v2/LICENSE",
+        "engine/github.com/hashicorp/golang-lru/v2/simplelru/LICENSE_list"
+      ],
+      "version": "v2.0.7"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-2-Clause"
+      ],
+      "module": "github.com/jedisct1/dlog",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/dlog/LICENSE"
+      ],
+      "version": "v0.0.0-20241212093805-3c5fd791b405"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/jedisct1/go-clocksmith",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/go-clocksmith/LICENSE"
+      ],
+      "version": "v0.0.0-20260103230147-eff3e038eebd"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/jedisct1/go-dnsstamps",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/go-dnsstamps/LICENSE"
+      ],
+      "version": "v0.0.0-20260518121737-6579dc73e4a2"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "ISC"
+      ],
+      "module": "github.com/jedisct1/go-hpke-compact",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/go-hpke-compact/LICENSE"
+      ],
+      "version": "v0.10.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "ISC"
+      ],
+      "module": "github.com/jedisct1/go-ipcrypt",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/go-ipcrypt/LICENSE"
+      ],
+      "version": "v0.1.2"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/jedisct1/go-minisign",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/go-minisign/LICENSE"
+      ],
+      "version": "v0.3.2"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/jedisct1/go-sieve-cache",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/go-sieve-cache/LICENSE"
+      ],
+      "version": "v0.1.9"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/jedisct1/xsecretbox",
+      "noticeFiles": [
+        "engine/github.com/jedisct1/xsecretbox/LICENSE"
+      ],
+      "version": "v1.0.6"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/k-sone/critbitgo",
+      "noticeFiles": [
+        "engine/github.com/k-sone/critbitgo/LICENSE"
+      ],
+      "version": "v1.4.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "Zlib"
+      ],
+      "module": "github.com/kardianos/service",
+      "noticeFiles": [
+        "engine/github.com/kardianos/service/LICENSE"
+      ],
+      "version": "v1.3.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/lifenjoiner/dhcpdns",
+      "noticeFiles": [
+        "engine/github.com/lifenjoiner/dhcpdns/LICENSE"
+      ],
+      "version": "v0.0.7"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/oneregex/revera/go",
+      "noticeFiles": [
+        "engine/github.com/oneregex/revera/go/LICENSE"
+      ],
+      "version": "v0.0.0-20261014081440-64b07f96fe82"
+    },
+    {
+      "declared": "indirect",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/quic-go/qpack",
+      "noticeFiles": [
+        "engine/github.com/quic-go/qpack/LICENSE.md"
+      ],
+      "version": "v0.6.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "github.com/quic-go/quic-go",
+      "noticeFiles": [
+        "engine/github.com/quic-go/quic-go/LICENSE"
+      ],
+      "version": "v0.66.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "module": "golang.org/x/crypto",
+      "noticeFiles": [
+        "engine/golang.org/x/crypto/LICENSE"
+      ],
+      "version": "v0.61.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "module": "golang.org/x/net",
+      "noticeFiles": [
+        "engine/golang.org/x/net/LICENSE"
+      ],
+      "version": "v0.65.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "module": "golang.org/x/sys",
+      "noticeFiles": [
+        "engine/golang.org/x/sys/LICENSE"
+      ],
+      "version": "v0.51.0"
+    },
+    {
+      "declared": "indirect",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "module": "golang.org/x/text",
+      "noticeFiles": [
+        "engine/golang.org/x/text/LICENSE"
+      ],
+      "version": "v0.45.0"
+    },
+    {
+      "declared": "direct",
+      "licenses": [
+        "MIT"
+      ],
+      "module": "gopkg.in/natefinch/lumberjack.v2",
+      "noticeFiles": [
+        "engine/gopkg.in/natefinch/lumberjack.v2/LICENSE"
+      ],
+      "version": "v2.2.1"
+    }
+  ],
+  "go": "go1.27.0",
+  "notices": [
+    {
+      "license": "Copyright/NOTICE",
+      "path": "engine/codeberg.org/miekg/dns/COPYRIGHT",
+      "sha256": "ab202f55a1485ccbe0ea8982039c8cb78c9883455ac2ced02d7da705bd2c62a7"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/codeberg.org/miekg/dns/LICENSE",
+      "sha256": "e1389de4d18f5f8c2c25f83061f8d808af0e9fac9f8d51886f45585670487c85"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/BurntSushi/toml/COPYING",
+      "sha256": "d21cb1c60785d6d3a84a7059323ccafc45c645b1bbda281c76a62d66ad2d7dc3"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/VividCortex/ewma/LICENSE",
+      "sha256": "9a6c3aa72d265f8f5fd6068d3de786741acb89edccf1c4011bc6a8b2ca64668c"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/github.com/cloudflare/circl/LICENSE",
+      "sha256": "b0da1764fe4d13d610b695536fc3f2ebc362482d053a1cd258e36975bc6b97a7"
+    },
+    {
+      "license": "Apache-2.0",
+      "path": "engine/github.com/coreos/go-systemd/v22/LICENSE",
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "license": "Copyright/NOTICE",
+      "path": "engine/github.com/coreos/go-systemd/v22/NOTICE",
+      "sha256": "572b159624f1898b40e9f09c9e4cfb65a595044960982aa95126bc28f7d1e6c0"
+    },
+    {
+      "license": "BSD-2-Clause",
+      "path": "engine/github.com/dchest/safefile/LICENSE",
+      "sha256": "fbb123ed9a98d2cb26f63ee6aedfb1bea1c3e12c08cb2c5f1ebd94a472f45dbb"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/github.com/fsnotify/fsnotify/LICENSE",
+      "sha256": "2dfbe6d2b5eb18b55148f3805d88648a09e0d17e38428123259afb08c8996e37"
+    },
+    {
+      "license": "BSD-2-Clause",
+      "path": "engine/github.com/gorilla/websocket/LICENSE",
+      "sha256": "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d"
+    },
+    {
+      "license": "MPL-2.0",
+      "path": "engine/github.com/hashicorp/go-immutable-radix/v2/LICENSE",
+      "sha256": "d6b1a865f1c8c697d343bd4e0ce61025f91898486a1f00d727f32e8644af77d3"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/hashicorp/go-syslog/LICENSE",
+      "sha256": "55f8dd5dbae46c0554588de6704650e495f1ff233e527da5d67cfed895b5d872"
+    },
+    {
+      "license": "MPL-2.0",
+      "path": "engine/github.com/hashicorp/golang-lru/v2/LICENSE",
+      "sha256": "6c7088eb877b5d7e6e0e9d27e822ea25fcda2e83f9eba59bb5f1418a656796e0"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/github.com/hashicorp/golang-lru/v2/simplelru/LICENSE_list",
+      "sha256": "6d462371baa8649492b06f51f154dba9b25d2ac9548369b8b4fdbbbb85f2f75d"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/hectane/go-acl/LICENSE.txt",
+      "sha256": "e8f4d38175a71a0bcb92e9af29ba837a5a35682f1d699df8cf02aec435203416"
+    },
+    {
+      "license": "BSD-2-Clause",
+      "path": "engine/github.com/jedisct1/dlog/LICENSE",
+      "sha256": "a199bb8a00ac7b591655e1d44a19a61433f3b8b6fe5ae135b9ebf817f692f884"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/jedisct1/go-clocksmith/LICENSE",
+      "sha256": "7b3fe9f4461d534b142dbf73f65f9990d03d56fc8b06f52ef14cd8e60add9257"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/jedisct1/go-dnsstamps/LICENSE",
+      "sha256": "880f689e6137e0189402167e78ddf21edb3ae56c03a094062778ce3fa52d681c"
+    },
+    {
+      "license": "ISC",
+      "path": "engine/github.com/jedisct1/go-hpke-compact/LICENSE",
+      "sha256": "4d88d0d15a21f789c558c23901f483ece9cc36730531a9bc9854aef135b439b4"
+    },
+    {
+      "license": "ISC",
+      "path": "engine/github.com/jedisct1/go-ipcrypt/LICENSE",
+      "sha256": "5253276080f78b4605a28c8998c6dc8c8301bf07748dd1cd6f4a7bb4d139e562"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/jedisct1/go-minisign/LICENSE",
+      "sha256": "85e01c33e313c01820211b4e249eb56c1b765c4c3be7c48d5cd341cf6fea5266"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/jedisct1/go-sieve-cache/LICENSE",
+      "sha256": "7754e6caa6351be73a427eee10a16915e4115ea44c5b3fe7626fae870c7366a2"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/jedisct1/xsecretbox/LICENSE",
+      "sha256": "880f689e6137e0189402167e78ddf21edb3ae56c03a094062778ce3fa52d681c"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/k-sone/critbitgo/LICENSE",
+      "sha256": "15f1925f146292f00320db64408bea2f9e55b131d30069deef2c451902ec2d0e"
+    },
+    {
+      "license": "Zlib",
+      "path": "engine/github.com/kardianos/service/LICENSE",
+      "sha256": "fd7885854c9ebd89997ab499a7bf5083c1681e58b6d7cb40a458906d5392d78a"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/lifenjoiner/dhcpdns/LICENSE",
+      "sha256": "02956e28e8f61c8039f22dd4c51974785814d4aca9ef56e028f180843b0161c3"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/oneregex/revera/go/LICENSE",
+      "sha256": "e4d43015c28b79b9387c783b61109288d10f4f7e0aedd24ff657e6276e0dc4a2"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/powerman/check/LICENSE",
+      "sha256": "f573f141eab600e6766df3ae9b494229a4a42f0794831ab1a72e88470b128774"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/powerman/check/internal/deepequal/LICENSE",
+      "sha256": "f968d7d1fd8338c2444bf1ae00115d999feb83670260d4045038199406706196"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/github.com/powerman/check/internal/deepequal/LICENSE-go",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "license": "BSD-2-Clause",
+      "path": "engine/github.com/powerman/check/internal/difflib/LICENSE",
+      "sha256": "2eb550be6801c1ea434feba53bf6d12e7c71c90253e0a9de4a4f46cf88b56477"
+    },
+    {
+      "license": "ISC",
+      "path": "engine/github.com/powerman/check/internal/spew/LICENSE",
+      "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/quic-go/qpack/LICENSE.md",
+      "sha256": "1b6a897efd39b20b3cdce8cd306160d115dbded39d855ceeffe21dc11e4d53df"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/github.com/quic-go/quic-go/LICENSE",
+      "sha256": "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/golang.org/x/crypto/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/golang.org/x/net/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/golang.org/x/sys/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "license": "BSD-3-Clause",
+      "path": "engine/golang.org/x/text/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "license": "MIT",
+      "path": "engine/gopkg.in/natefinch/lumberjack.v2/LICENSE",
+      "sha256": "9622cbfd055d92991dcf523a256840424cc6356eab93beb4a93a973dec046492"
+    }
+  ],
+  "repository": "https://github.com/DNSCrypt/dnscrypt-proxy",
+  "tag": "2.1.22",
+  "vcsModified": true
+}

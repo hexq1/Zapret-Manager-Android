@@ -66,9 +66,10 @@ type State struct {
 }
 type Manager struct {
 	State
-	Root string
-	SDK  int
-	ABI  string
+	Root          string
+	SDK           int
+	ABI           string
+	RecoveryError string
 }
 
 var idPattern = regexp.MustCompile("^[a-z][a-z0-9_-]{0,47}$")

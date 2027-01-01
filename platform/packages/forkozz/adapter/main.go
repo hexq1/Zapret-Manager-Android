@@ -3,6 +3,7 @@ package main
 import (
 	"encoding/json"
 	"fmt"
+	"net"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -94,12 +95,8 @@ func startEngine() {
 		}
 	}()
 
-	time.Sleep(time.Second)
-
-	id := identity(pid)
-	if id == "" {
-		panic("Sing-box завершился при запуске")
-	}
+	id, err := waitEngine(pid, 5*time.Second, tunReady)
+	check(err)
 
 	check(os.WriteFile(
 		filepath.Join(data, "engine.pid"),
@@ -112,6 +109,33 @@ func startEngine() {
 
 	check(cmd.Process.Release())
 	success = true
+}
+
+func tunReady() bool {
+	// Interface creation precedes IFF_UP. Query the current network namespace.
+	iface, err := net.InterfaceByName(tunName)
+	return err == nil && iface.Flags&net.FlagUp != 0
+}
+
+func waitEngine(pid int, timeout time.Duration, ready func() bool) (string, error) {
+	deadline := time.NewTimer(timeout)
+	defer deadline.Stop()
+	poll := time.NewTicker(100 * time.Millisecond)
+	defer poll.Stop()
+	for {
+		id := identity(pid)
+		if id == "" {
+			return "", fmt.Errorf("Sing-box завершился при запуске")
+		}
+		if ready() {
+			return id, nil
+		}
+		select {
+		case <-deadline.C:
+			return "", fmt.Errorf("Sing-box не подготовил TUN-интерфейс за %s", timeout)
+		case <-poll.C:
+		}
+	}
 }
 
 func stopEngine() {

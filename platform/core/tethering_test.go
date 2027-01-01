@@ -54,7 +54,7 @@ func TestTetherSelection(t *testing.T) {
 	now := parseTethering(tetherFixture, neighborsFixture)
 	call := func() tetherInventory { return m.tetherRequest(query, func() tetherInventory { return now }) }
 	selected := call().Selected
-	if len(selected) != 1 || !now.contains(selected[0]) {
+	if len(selected) != 1 || !now.Contains(selected[0]) {
 		t.Fatal(selected)
 	}
 	query.Values["IP"] = "2001:db8::2"
@@ -63,7 +63,7 @@ func TestTetherSelection(t *testing.T) {
 		t.Fatal(selected)
 	}
 	now = parseTethering(tetherFixture, "2001:db8::2 dev swlan0 lladdr 02:00:00:00:00:08 REACHABLE")
-	if now.contains(selected[0]) {
+	if now.Contains(selected[0]) {
 		t.Fatal("address reassigned")
 	}
 	if attempt(func() { call() }) == nil {
@@ -101,7 +101,7 @@ func TestTetherResolveSelection(t *testing.T) {
 		t.Fatal(persisted)
 	}
 	for _, a := range persisted.Resolved {
-		if a.IP == "" || !inv.contains(a) {
+		if a.IP == "" || !inv.Contains(a) {
 			t.Fatal(a)
 		}
 	}

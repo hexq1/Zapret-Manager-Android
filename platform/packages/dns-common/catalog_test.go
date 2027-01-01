@@ -23,3 +23,25 @@ func TestCatalogPage(t *testing.T) {
 		t.Fatal("search ignored")
 	}
 }
+
+func TestExcludedPresets(t *testing.T) {
+	rows := []resolverRecord{{Name: "yandex", Proto: "DoH"}, {Name: "YANDEX-safe-ipv6", Proto: "DoH"},
+		{Name: "family", Proto: "DoH", Description: "Safe search in Google and Yandex."}, {Name: "quad9", Proto: "DNSCrypt"}}
+	page := catalogPage(rows, "", "", 0)
+	allowed := page["servers"].([]resolverRecord)
+	if page["total"] != 2 || len(allowed) != 2 || strings.Contains(strings.ToLower(allowed[0].Description), "yandex") {
+		t.Fatal("excluded preset or mention leaked")
+	}
+	if rows[2].Description != "Safe search in Google and Yandex." {
+		t.Fatal("source records modified")
+	}
+	p := resolverProfile{Protocol: "all", Strategy: "p2"}
+	raw, err := profileTOML(p, rows, profileTemplate, "/signed/resources")
+	if err != nil || strings.Contains(strings.ToLower(string(raw)), "yandex") || !strings.Contains(string(raw), `server_names = ["family","quad9"]`) {
+		t.Fatal("automatic selection escaped filtered pool", err)
+	}
+	p.Servers = []string{"yandex"}
+	if _, err := profileTOML(p, rows, profileTemplate, "/signed/resources"); err == nil {
+		t.Fatal("excluded built-in selected")
+	}
+}

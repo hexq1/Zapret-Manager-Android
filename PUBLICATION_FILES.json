@@ -1,8 +1,50 @@
 {
+  "base": "8f481f1e1912bbb35c566bef96c446576767e380",
+  "release": "v0.1.0-dev.1",
   "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "sha256": "92f74bc11822e477c5ec824323b68c941ceb55c13f3aacb88458af07e5033dd1"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "4dd601ac1c6296361e694c1e0a3a1e1b51479c762e22695a9136ebc9103120a7"
+    },
+    {
+      "path": "COMPATIBILITY.md",
+      "sha256": "679f2d9deeff1e87525efb98f526c5a26d47d639c8ea35ff64115ee6493c2043"
+    },
+    {
+      "path": "COMPONENTS.md",
+      "sha256": "344de8aa116a1669962d13b8c7d7467ccdf66d173b02d0efd735a4f0124676c8"
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "c7596b7b7cae3ca6d7cf174074ceeb7747512fb8ea61b8cf6937ebea935135e8"
+    },
     {
       "path": "LICENSE",
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "README.md",
+      "sha256": "37c64abd1aa964923ea9b4b0771ce062241277e1299cccdf6021da7000ad4980"
+    },
+    {
+      "path": "SOURCE_AUDIT.md",
+      "sha256": "ae3667c82e33a96f03b2fb0d30729ee962ac626c76eabd2cce3ca058605afa89"
+    },
+    {
+      "path": "platform/FORKOZZ_NEXT.md",
+      "sha256": "b40eba673e7ffe74a465a533cc697f0e97d453d24451f587e5ef0ace8fe949ea"
+    },
+    {
+      "path": "platform/UPSTREAM_SYNC.md",
+      "sha256": "c62de45e8d97dd03a59c0e9bd76056885c2d993928bba03dc88808f9cb32e0ae"
+    },
+    {
+      "path": "platform/androidapps/README.md",
+      "sha256": "8e24fd410607a7fe482609d65b93d4c3aa62ef42b5f75acb14f2160dacb0216b"
     },
     {
       "path": "platform/androidapps/activities.go",
@@ -37,6 +79,10 @@
       "sha256": "ddab8b5025cd7ada50602b79d799a9bf0d6c755c1c399f9d1a10fd777f846533"
     },
     {
+      "path": "platform/app/build.gradle.kts",
+      "sha256": "05f08f949f7ca577cba5729e9606962def233d7faf53ffdf54834f45db4e199d"
+    },
+    {
       "path": "platform/app/src/main/AndroidManifest.xml",
       "sha256": "db92e1318671adf724532212f0712f2c08990ebf9e4fc4482b9cc3d940693ae6"
     },
@@ -46,7 +92,7 @@
     },
     {
       "path": "platform/app/src/main/assets/android.js",
-      "sha256": "3753203e29538e2c710e87afb9436cf173f36b0e0a6786fd13309f8cfd8da59d"
+      "sha256": "c30c47f17e3bae730609cf7f67082df2bfa563f50cc3c57c2e46223a98b1f417"
     },
     {
       "path": "platform/app/src/main/assets/app.css",
@@ -57,12 +103,16 @@
       "sha256": "5776dbc3b72d21e29655ae3b4c555341b29d3fe53736765a5497247dea999ee1"
     },
     {
+      "path": "platform/app/src/main/assets/notice.txt",
+      "sha256": "5c124b437cd627b1c1cceea021c5432326ebc3f71a09c3795cdf1c1f8494dcc5"
+    },
+    {
       "path": "platform/app/src/main/assets/upstream.js",
       "sha256": "f1b6505cfd92d84528383df2a7216fb573151a514e3c58dc2d56ff46ab226fd9"
     },
     {
       "path": "platform/app/src/main/java/org/zapret/platform/MainActivity.java",
-      "sha256": "053388fccaaaa3dcb98300935a9156169bdb5513d9c430fb8cc8ca5a3eb25608"
+      "sha256": "2d80398fe465a41e915a89e41beef8ad68df5ab8b53e2d166f9f55516e52cbe3"
     },
     {
       "path": "platform/app/src/main/java/org/zapret/platform/OwnerApplications.java",
@@ -73,12 +123,28 @@
       "sha256": "bbfe0f502cea8de185f7c18c79d734ff5aa6f46e103ba049868e87157b3c8780"
     },
     {
+      "path": "platform/build.gradle.kts",
+      "sha256": "2d30f9bb78f4b931a48475fa3908865f832193d32e787361baaac1a74d1d1ad4"
+    },
+    {
       "path": "platform/core/capabilities.go",
       "sha256": "ad1f187ec2d237b906710dcec48acb41f9ebe720d23a9e2e66c2c5a202361f58"
     },
     {
       "path": "platform/core/capabilities_test.go",
       "sha256": "2fb5184f74da2882605b1f05c72da1fda31c47db9209099c7aa4f92c4f464d4f"
+    },
+    {
+      "path": "platform/core/catalog.go",
+      "sha256": "95b43d21ef455d6ddbc5803f091ea25f003978eef19667c1cbcfb6ffa4a0d53c"
+    },
+    {
+      "path": "platform/core/catalog_key.go",
+      "sha256": "770f8a65caea3a67adebaba330372ac07db7f2111977ce6c8c1dade44c50a851"
+    },
+    {
+      "path": "platform/core/catalog_test.go",
+      "sha256": "ae1f8484eeb8fc61a602e5c7533b84d04139c1790cbcc259ef8d9bee10da34f5"
     },
     {
       "path": "platform/core/conflicts.go",
@@ -94,7 +160,7 @@
     },
     {
       "path": "platform/core/go.mod",
-      "sha256": "4e8ec8e8e3ecabcd813dae1021e0d03bf4a264c3280ff702116ba78bdd15fdf0"
+      "sha256": "79128188e14f8548e5f1d3c7ed443eec96001e805455b7b117bb3b2e62a2e0b2"
     },
     {
       "path": "platform/core/install_conflicts_test.go",
@@ -122,7 +188,7 @@
     },
     {
       "path": "platform/core/main.go",
-      "sha256": "05c91968723fea24c6c1442fc63d9fbd34785bd50c27f3a908ee0a4737482025"
+      "sha256": "fefa8fc98442da98a939128f0df8f05b9c60595ee969f06344a03f1ca215aabd"
     },
     {
       "path": "platform/core/pages_test.go",
@@ -133,24 +199,32 @@
       "sha256": "c1354a8679c44b1cfad968eefc2cab8b51d3782e3b296dfa903d84621899c7ca"
     },
     {
+      "path": "platform/core/recovery_test.go",
+      "sha256": "dda5fcda67f74a0e34c0d2e5ed86f7950f1e4134d888d8a2ba4c934ef1181569"
+    },
+    {
       "path": "platform/core/store.go",
-      "sha256": "4ee227e888dc592b214094d86c83d0a56be0f92f0cabd3a4465a2cf5cd23b511"
+      "sha256": "03fa243b5656a9cb574d02d8c2dea8fb47072508843f7b24ba9001731158b378"
     },
     {
       "path": "platform/core/tether_policy_test.go",
-      "sha256": "5eb2e37c8454ba9b8ddda485b9c0acc0adf2a1fabdc8e689f3f95753df485a4b"
+      "sha256": "90c1ce0978af49f175cd8a578a911029a73d24919de54b13d9a4f79fa0e09824"
     },
     {
       "path": "platform/core/tethering.go",
-      "sha256": "0c9f45da0356ed4492d5c659863fcdfdf3b2b9a14c072b617e0c7e4df481df6c"
+      "sha256": "8ad9a4e8258b6ffda6208bb97b0c8a0df95a7daf5aac58d8560be0b484bf7b29"
     },
     {
       "path": "platform/core/tethering_test.go",
-      "sha256": "cf4b88a949c4806c92e85dee86e693955a807a7c1e24bcd0e8be08f2bea3a55f"
+      "sha256": "4f5d7bcce294c8453d756b0e5bf367b1d7b22c0f65a59b3fe8005ba764504c2a"
     },
     {
       "path": "platform/module/customize.sh",
       "sha256": "9e321b0f45e13d82584fba98aca7dbfb6a01d4b7d20e4b8f83451bdf667af6e9"
+    },
+    {
+      "path": "platform/module/module.prop",
+      "sha256": "a0c8134260d0322a9c78c6fe291e3ab653ff98c98dee5d59d58feb679836df13"
     },
     {
       "path": "platform/module/service.sh",
@@ -159,6 +233,10 @@
     {
       "path": "platform/packages/build-uci.sh",
       "sha256": "962335282d63736337da0a82d440f1283cc11a6d0bc916dab9e90408eb12bdc4"
+    },
+    {
+      "path": "platform/packages/bytetube/README.md",
+      "sha256": "c28fd15c962b141125d9c5deff4f48a9bd054aa13d96480e8d91a1aaad1053c4"
     },
     {
       "path": "platform/packages/bytetube/control.go",
@@ -170,7 +248,7 @@
     },
     {
       "path": "platform/packages/bytetube/manifest.json",
-      "sha256": "f99c068f928ad7ba38c40c99aaba10bcf2c27e565f3f37f83acfa114c523f79b"
+      "sha256": "bfadb86481fbcacb270c28a4a36ccfd4a6225de7474b5a0472b2cde3985f8dac"
     },
     {
       "path": "platform/packages/bytetube/page.js",
@@ -185,12 +263,20 @@
       "sha256": "a59b09637a4b9e637baa297ef5e6f11a4d1c75c68632d1539933247835e3d3c4"
     },
     {
+      "path": "platform/packages/dns-common/LICENSE_AUDIT.md",
+      "sha256": "538e1c4822fee7052948505e6f05055600ff42227438b1e09b29f3edb5a15d11"
+    },
+    {
+      "path": "platform/packages/dns-common/README.md",
+      "sha256": "8b33b8a09e7d3d18359230a1d1ccfcdb804954a062241d2b7416498ce3328477"
+    },
+    {
       "path": "platform/packages/dns-common/build.py",
-      "sha256": "b5a6c62b8b25eb39c381a128bc2c5beb28ae8884b749c49b12bdc02df11b000b"
+      "sha256": "000470b85d59e180407cd0dc6eaedad66bb736d83a9faa7dd0fab3ec5ffc2aa5"
     },
     {
       "path": "platform/packages/dns-common/catalog.go",
-      "sha256": "9ed09d1644f1e9274ec7942b41c32bcd4f99c24dded29c4c5e92fde74bd5150d"
+      "sha256": "8e9563687c3888fcc980b3787356beb50d69c4a4db284a4d41e5d2b9a4063d11"
     },
     {
       "path": "platform/packages/dns-common/catalog_data.py",
@@ -198,7 +284,7 @@
     },
     {
       "path": "platform/packages/dns-common/catalog_test.go",
-      "sha256": "4fe569404503d373c0de9a2265e5f14096b188d3e52b25ad3b60e988350455e7"
+      "sha256": "3f1915405e2f28b85e41027aa95346d04cb404474953b81ef3b21c55eba14849"
     },
     {
       "path": "platform/packages/dns-common/engine.sh",
@@ -214,7 +300,7 @@
     },
     {
       "path": "platform/packages/dns-common/main.go",
-      "sha256": "54a709afb5f4581de4cdba9e622fe4b7649ae1c82f629f0ce8569566800ae081"
+      "sha256": "f53a3b8f633da56c3def22008eef452112228ab39aa393e7810c1cefd2a3f0d6"
     },
     {
       "path": "platform/packages/dns-common/probe.go",
@@ -226,7 +312,7 @@
     },
     {
       "path": "platform/packages/dns-common/profile.go",
-      "sha256": "350370028c896fa5eac75898133ab5bf74d0e871e64e58254e96f036a5e7b7b1"
+      "sha256": "1b995952d03946ad7107dd8f76bda14d1bdb9c74957ce0eae411601a2abbaa55"
     },
     {
       "path": "platform/packages/dns-common/profile_page.mjs",
@@ -234,11 +320,183 @@
     },
     {
       "path": "platform/packages/dns-common/profile_test.go",
-      "sha256": "eacd1d22fa6bec0c2a188ccbe98f6d09876cf8924880732fd804c4cfe000ea70"
+      "sha256": "4c1f49970bea793a3f8dd3735d5f84e9446e168f8a8f3d4d5583e81589908c9a"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/DEPENDENCIES.json",
+      "sha256": "c5c8e95ff6c82642b9972f7b813c0be1c75f406e904d840f6a7bfeb10fec494a"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/DNSCrypt-Proxy-LICENSE",
+      "sha256": "df79be79d89973e01fbcdfff58609e0948b95712354ec8f8c79079d47b92d7cf"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/Go-LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/SOURCE-NOTICE",
+      "sha256": "f3e89db4b4538a28362960014fbe12aae6342d87b7c8dc7803813538ac277eee"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/codeberg.org/miekg/dns/COPYRIGHT",
+      "sha256": "ab202f55a1485ccbe0ea8982039c8cb78c9883455ac2ced02d7da705bd2c62a7"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/codeberg.org/miekg/dns/LICENSE",
+      "sha256": "e1389de4d18f5f8c2c25f83061f8d808af0e9fac9f8d51886f45585670487c85"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/BurntSushi/toml/COPYING",
+      "sha256": "d21cb1c60785d6d3a84a7059323ccafc45c645b1bbda281c76a62d66ad2d7dc3"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/VividCortex/ewma/LICENSE",
+      "sha256": "9a6c3aa72d265f8f5fd6068d3de786741acb89edccf1c4011bc6a8b2ca64668c"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/cloudflare/circl/LICENSE",
+      "sha256": "b0da1764fe4d13d610b695536fc3f2ebc362482d053a1cd258e36975bc6b97a7"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/coreos/go-systemd/v22/LICENSE",
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/coreos/go-systemd/v22/NOTICE",
+      "sha256": "572b159624f1898b40e9f09c9e4cfb65a595044960982aa95126bc28f7d1e6c0"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/dchest/safefile/LICENSE",
+      "sha256": "fbb123ed9a98d2cb26f63ee6aedfb1bea1c3e12c08cb2c5f1ebd94a472f45dbb"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/fsnotify/fsnotify/LICENSE",
+      "sha256": "2dfbe6d2b5eb18b55148f3805d88648a09e0d17e38428123259afb08c8996e37"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/gorilla/websocket/LICENSE",
+      "sha256": "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/hashicorp/go-immutable-radix/v2/LICENSE",
+      "sha256": "d6b1a865f1c8c697d343bd4e0ce61025f91898486a1f00d727f32e8644af77d3"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/hashicorp/go-syslog/LICENSE",
+      "sha256": "55f8dd5dbae46c0554588de6704650e495f1ff233e527da5d67cfed895b5d872"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/hashicorp/golang-lru/v2/LICENSE",
+      "sha256": "6c7088eb877b5d7e6e0e9d27e822ea25fcda2e83f9eba59bb5f1418a656796e0"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/hashicorp/golang-lru/v2/simplelru/LICENSE_list",
+      "sha256": "6d462371baa8649492b06f51f154dba9b25d2ac9548369b8b4fdbbbb85f2f75d"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/hectane/go-acl/LICENSE.txt",
+      "sha256": "e8f4d38175a71a0bcb92e9af29ba837a5a35682f1d699df8cf02aec435203416"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/dlog/LICENSE",
+      "sha256": "a199bb8a00ac7b591655e1d44a19a61433f3b8b6fe5ae135b9ebf817f692f884"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/go-clocksmith/LICENSE",
+      "sha256": "7b3fe9f4461d534b142dbf73f65f9990d03d56fc8b06f52ef14cd8e60add9257"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/go-dnsstamps/LICENSE",
+      "sha256": "880f689e6137e0189402167e78ddf21edb3ae56c03a094062778ce3fa52d681c"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/go-hpke-compact/LICENSE",
+      "sha256": "4d88d0d15a21f789c558c23901f483ece9cc36730531a9bc9854aef135b439b4"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/go-ipcrypt/LICENSE",
+      "sha256": "5253276080f78b4605a28c8998c6dc8c8301bf07748dd1cd6f4a7bb4d139e562"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/go-minisign/LICENSE",
+      "sha256": "85e01c33e313c01820211b4e249eb56c1b765c4c3be7c48d5cd341cf6fea5266"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/go-sieve-cache/LICENSE",
+      "sha256": "7754e6caa6351be73a427eee10a16915e4115ea44c5b3fe7626fae870c7366a2"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/jedisct1/xsecretbox/LICENSE",
+      "sha256": "880f689e6137e0189402167e78ddf21edb3ae56c03a094062778ce3fa52d681c"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/k-sone/critbitgo/LICENSE",
+      "sha256": "15f1925f146292f00320db64408bea2f9e55b131d30069deef2c451902ec2d0e"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/kardianos/service/LICENSE",
+      "sha256": "fd7885854c9ebd89997ab499a7bf5083c1681e58b6d7cb40a458906d5392d78a"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/lifenjoiner/dhcpdns/LICENSE",
+      "sha256": "02956e28e8f61c8039f22dd4c51974785814d4aca9ef56e028f180843b0161c3"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/oneregex/revera/go/LICENSE",
+      "sha256": "e4d43015c28b79b9387c783b61109288d10f4f7e0aedd24ff657e6276e0dc4a2"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/powerman/check/LICENSE",
+      "sha256": "f573f141eab600e6766df3ae9b494229a4a42f0794831ab1a72e88470b128774"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/powerman/check/internal/deepequal/LICENSE",
+      "sha256": "f968d7d1fd8338c2444bf1ae00115d999feb83670260d4045038199406706196"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/powerman/check/internal/deepequal/LICENSE-go",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/powerman/check/internal/difflib/LICENSE",
+      "sha256": "2eb550be6801c1ea434feba53bf6d12e7c71c90253e0a9de4a4f46cf88b56477"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/powerman/check/internal/spew/LICENSE",
+      "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/quic-go/qpack/LICENSE.md",
+      "sha256": "1b6a897efd39b20b3cdce8cd306160d115dbded39d855ceeffe21dc11e4d53df"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/github.com/quic-go/quic-go/LICENSE",
+      "sha256": "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/golang.org/x/crypto/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/golang.org/x/net/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/golang.org/x/sys/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/golang.org/x/text/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/dns-common/redist/engine/gopkg.in/natefinch/lumberjack.v2/LICENSE",
+      "sha256": "9622cbfd055d92991dcf523a256840424cc6356eab93beb4a93a973dec046492"
     },
     {
       "path": "platform/packages/dns-common/test.py",
-      "sha256": "babbe3a0b44cff0f71c75c44918550ad4eeb2f552947cf207e1c2154819ea08f"
+      "sha256": "bf28bdbf8c54d1d69c2a548949ade75246b1af686b3fd75cd08677a9ad5719f4"
     },
     {
       "path": "platform/packages/dns-common/test_listeners.py",
@@ -249,8 +507,12 @@
       "sha256": "e37e8a261c050e96fb963eda4585db107008b9df18813ed4618e89c56906fc85"
     },
     {
+      "path": "platform/packages/dnscrypt/README.md",
+      "sha256": "a45e227e272ab65118e754648829aebf8cac6c82b5e16e64b19a215ab098a385"
+    },
+    {
       "path": "platform/packages/dnscrypt/manifest.json",
-      "sha256": "6bd9c573da0c9336d3762a3d2a1c426086c2e3fe336ae94d5141996b46142aa6"
+      "sha256": "067acb3dcf62a008fa7127044f0c2bd9ed99a429c00550277477e2b0e0e97c10"
     },
     {
       "path": "platform/packages/dnscrypt/page.js",
@@ -306,11 +568,11 @@
     },
     {
       "path": "platform/packages/doh/manifest.json",
-      "sha256": "263d794c148fc6a8f8c3b750d350b4967daa6e389fb110ca4c09e1fbfd0fcd4f"
+      "sha256": "3cb905184ffe555848263fa61dc6a575215456629cec9b01f9ca364c1f0e7778"
     },
     {
       "path": "platform/packages/doh/page.js",
-      "sha256": "07966cbed32612e52cab489af5894bb43f917f28998b8e7110ff5b450ceb8f09"
+      "sha256": "3496bbec0f1d8d9ccc4a0d2010c93d0638af9c7f8bf264875d59957021642e69"
     },
     {
       "path": "platform/packages/forkozz/adapter/config.go",
@@ -346,7 +608,7 @@
     },
     {
       "path": "platform/packages/forkozz/adapter/main.go",
-      "sha256": "d2dc4f6f6a6f306e8b9e2cd9526590bb27c20ba4b9239fb6be104d44d11da6bb"
+      "sha256": "fbff30c35fb26f73fc503984dcce8b6d3dc82b8bc46bb8f6b9866f3212b34eb1"
     },
     {
       "path": "platform/packages/forkozz/adapter/managed_routes.go",
@@ -383,6 +645,10 @@
     {
       "path": "platform/packages/forkozz/adapter/sections_rpc.go",
       "sha256": "2b8d154c0a294712b70b79105f1e5a747d5e8a655af79e8617c6200bba7ac227"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/startup_test.go",
+      "sha256": "69a50049eb311b3e03f444f7ab0b300d873e4ef7fc62aa7873625e440e16235f"
     },
     {
       "path": "platform/packages/forkozz/adapter/storage_test.go",
@@ -423,6 +689,10 @@
     {
       "path": "platform/packages/forkozz/importer/main.go",
       "sha256": "c401fac56034f54ff25c4d786a2a023cf9288488dc7f184b07c19aa4ba6841de"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/main_test.go",
+      "sha256": "c80e936d31195c054f7fbcf358336ff6592fc3b2acbeba73139839f7737b0929"
     },
     {
       "path": "platform/packages/forkozz/importer/mihomo.go",
@@ -489,6 +759,10 @@
       "sha256": "0502668850e461be50b7efe85cf4e216b15000f9f81d520285f686994fea476a"
     },
     {
+      "path": "platform/packages/forkozz/licenses/Sing-box-Extended-LICENSE",
+      "sha256": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c"
+    },
+    {
       "path": "platform/packages/forkozz/manifest.json",
       "sha256": "18f63208bd7965bd0d6067a980b75b67152162459066928ffc9508326c5865e6"
     },
@@ -527,6 +801,10 @@
     {
       "path": "platform/packages/forkozz/view.py",
       "sha256": "0aecef14c34923c8a42798516a26266985da41dfa62476a89270acdf254dab40"
+    },
+    {
+      "path": "platform/packages/mixomo/README.md",
+      "sha256": "fa63a6dd9284f023e15824b95d0e14a796eac84b86740aceba643ffa11a9a47c"
     },
     {
       "path": "platform/packages/mixomo/adapter/editor.go",
@@ -591,6 +869,10 @@
     {
       "path": "platform/packages/mixomo/warp.sh",
       "sha256": "f35898875e2bad284ecdea809a667fd7b4ea3e5076e57b5bf777d5fc47d13a81"
+    },
+    {
+      "path": "platform/packages/podkoplite/README.md",
+      "sha256": "765c6e7542e6cc5ac5e5bd29004af0dd59a9aac2aabeeb55562c8d71115aa222"
     },
     {
       "path": "platform/packages/podkoplite/adapter/apps.go",
@@ -773,6 +1055,10 @@
       "sha256": "f2140a781cff4f4ad57173632b7907899c02e2e4aa08c2fcfb2b3b8309c7191d"
     },
     {
+      "path": "platform/packages/tgws/README.md",
+      "sha256": "2ae188f95ba8743c1b275d1ccc8ace73eeddb23d37ac58c0c3cb088d5309d79b"
+    },
+    {
       "path": "platform/packages/tgws/control.sh",
       "sha256": "c288a9657cfe13e18c28926734daf2cf178856aa01f58b470da7669d5d7a4122"
     },
@@ -814,7 +1100,7 @@
     },
     {
       "path": "platform/packages/tgws/manifest.json",
-      "sha256": "ed9c905651eb30aca56f321963a4514742d0e2a6aa4f6572f7c5da16ebba9c0c"
+      "sha256": "55cb26486159dc0876612406c00351c6ac8a5e12ccff07bd9bf3752f5143b601"
     },
     {
       "path": "platform/packages/tgws/page.js",
@@ -822,7 +1108,1023 @@
     },
     {
       "path": "platform/packages/tgws/prepare.py",
-      "sha256": "891ec6433aed259b0966785417cf04f8e2a80f891074a498d62d2bf6d421f880"
+      "sha256": "a63616de4364b184955b4b1ec1f907f58a1add30140ae96f1519ec12a49e2654"
+    },
+    {
+      "path": "platform/packages/tgws/redist/DEPENDENCIES.json",
+      "sha256": "77767c0a575aac28b1557681fedd6aadc537d541750fa93b150bc8a5aa4f2ce9"
+    },
+    {
+      "path": "platform/packages/tgws/redist/Go-LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/tgws/redist/SOURCE.json",
+      "sha256": "4fd200afba61bf47bf4db57281cefb22ac36e212865645262d69b44e879aadfd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/go/github.com/sagernet/sing/LICENSE",
+      "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/go/golang.org/x/net/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/tgws/redist/go/golang.org/x/sys/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/aes-0.8.4/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/aes-0.8.4/LICENSE-MIT",
+      "sha256": "f7e8ab639afef15573680c97f796166835cbeb3865175882fea41c60d106b733"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/aho-corasick-1.1.4/COPYING",
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/aho-corasick-1.1.4/LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstream-1.0.0/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstream-1.0.0/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstyle-1.0.14/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstyle-1.0.14/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstyle-parse-1.0.0/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstyle-parse-1.0.0/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstyle-query-1.1.5/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/anstyle-query-1.1.5/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/async-http-proxy-1.2.5/LICENSE",
+      "sha256": "bea8b4560362c7bf0293b4fac6a7d4bde6d8dbf789a5aa2add1926a48bfc6e79"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/atomic-waker-1.1.2/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/atomic-waker-1.1.2/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/atomic-waker-1.1.2/LICENSE-THIRD-PARTY",
+      "sha256": "6226d0632e2e1a80c23597e964da9812ae193c535fe058154afb034e94167aa5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/base64-0.13.1/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/base64-0.13.1/LICENSE-MIT",
+      "sha256": "0dd882e53de11566d50f8e8e2d5a651bcf3fabee4987d70f306233cf39094ba7"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/block-buffer-0.10.4/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/block-buffer-0.10.4/LICENSE-MIT",
+      "sha256": "d5c22aa3118d240e877ad41c5d9fa232f9c77d757d4aac0c2f943afc0a95e0ef"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/byteorder-1.5.0/COPYING",
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/byteorder-1.5.0/LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/bytes-1.12.1/LICENSE",
+      "sha256": "45f522cacecb1023856e46df79ca625dfc550c94910078bd8aec6e02880b3d42"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cc-1.4.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cc-1.4.0/LICENSE-MIT",
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cfg-if-1.0.4/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cfg-if-1.0.4/LICENSE-MIT",
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cipher-0.4.4/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cipher-0.4.4/LICENSE-MIT",
+      "sha256": "5c7bd92d1f096f12203dc1b601e3cb17484fa1b023e30b6b8edcc80e416237ec"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap-4.6.5/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap-4.6.5/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap_builder-4.6.5/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap_builder-4.6.5/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap_derive-4.6.4/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap_derive-4.6.4/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap_lex-1.1.0/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/clap_lex-1.1.0/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/colorchoice-1.0.5/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/colorchoice-1.0.5/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cpufeatures-0.2.17/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/cpufeatures-0.2.17/LICENSE-MIT",
+      "sha256": "ae9baa7beea910273c2f384c2a6b721fb7bd02bda3436074a1072e4ee689f985"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/crypto-common-0.1.7/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/crypto-common-0.1.7/LICENSE-MIT",
+      "sha256": "3521672491a3479422d5fe1aca6645dd2984090f85da6e5205abfb18fb7a6897"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ctr-0.9.2/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ctr-0.9.2/LICENSE-MIT",
+      "sha256": "63af4bea227c94d021e99427f6ca3a4b8efddadcca93ab6130f708cf6138cf68"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/data-encoding-2.11.0/LICENSE",
+      "sha256": "b68ad1a3367b825447089e1f8d6829b97f47a89eb78d2f4ebaef4672f5606186"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/digest-0.10.7/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/digest-0.10.7/LICENSE-MIT",
+      "sha256": "9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/displaydoc-0.2.7/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/displaydoc-0.2.7/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/either-1.17.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/either-1.17.0/LICENSE-MIT",
+      "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/equivalent-1.0.2/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/equivalent-1.0.2/LICENSE-MIT",
+      "sha256": "7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/errno-0.3.14/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/errno-0.3.14/LICENSE-MIT",
+      "sha256": "8764a597675778ddfd4e25f81b08a05dbcf089ac05662df7613fe67f150e3aa2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/find-msvc-tools-0.1.9/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/find-msvc-tools-0.1.9/LICENSE-MIT",
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/fnv-1.0.7/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/fnv-1.0.7/LICENSE-MIT",
+      "sha256": "65fdb6c76cd61612070c066eec9ecdb30ee74fb27859d0d9af58b9f499fd0c3e"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/form_urlencoded-1.2.2/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/form_urlencoded-1.2.2/LICENSE-MIT",
+      "sha256": "20c7855c364d57ea4c97889a5e8d98470a9952dade37bd9248b9a54431670e5e"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-core-0.3.33/LICENSE-APACHE",
+      "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-core-0.3.33/LICENSE-MIT",
+      "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-macro-0.3.33/LICENSE-APACHE",
+      "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-macro-0.3.33/LICENSE-MIT",
+      "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-sink-0.3.33/LICENSE-APACHE",
+      "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-sink-0.3.33/LICENSE-MIT",
+      "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-task-0.3.33/LICENSE-APACHE",
+      "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-task-0.3.33/LICENSE-MIT",
+      "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-util-0.3.33/LICENSE-APACHE",
+      "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/futures-util-0.3.33/LICENSE-MIT",
+      "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/generic-array-0.14.7/LICENSE",
+      "sha256": "c09aae9d3c77b531f56351a9947bc7446511d6b025b3255312d3e3442a9a7583"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/getrandom-0.2.17/LICENSE-APACHE",
+      "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/getrandom-0.2.17/LICENSE-MIT",
+      "sha256": "42fa16951ce7f24b5a467a40e5b449a1d41e662f97ca779864f053f39e097737"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/getrandom-0.3.4/LICENSE-APACHE",
+      "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/getrandom-0.3.4/LICENSE-MIT",
+      "sha256": "29e9fe5074bd27e0e5d5d110394fbbcd841baee2651a3c4b4560a632702cede4"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/h2-0.4.13/LICENSE",
+      "sha256": "b21623012e6c453d944b0342c515b631cfcbf30704c2621b291526b69c10724d"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/hashbrown-0.17.1/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/hashbrown-0.17.1/LICENSE-MIT",
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/heck-0.5.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/heck-0.5.0/LICENSE-MIT",
+      "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/hex-0.4.3/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/hex-0.4.3/LICENSE-MIT",
+      "sha256": "f7bdb3426d045cd50efd4953026e3eb5a83d0199f458a075602611b9344da5b9"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/hmac-0.12.1/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/hmac-0.12.1/LICENSE-MIT",
+      "sha256": "9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/http-1.5.0/LICENSE-APACHE",
+      "sha256": "8bb1b50b0e5c9399ae33bd35fab2769010fa6c14e8860c729a52295d84896b7a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/http-1.5.0/LICENSE-MIT",
+      "sha256": "dc91f8200e4b2a1f9261035d4c18c33c246911a6c0f7b543d75347e61b249cff"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/httparse-1.10.1/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/httparse-1.10.1/LICENSE-MIT",
+      "sha256": "391a5396cec6230bfabd4ef4eb2350eb895bc5efce377a2218f5702ed020d3e3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_collections-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_locale_core-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_normalizer-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_normalizer_data-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_properties-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_properties_data-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/icu_provider-2.2.0/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/idna-1.1.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/idna-1.1.0/LICENSE-MIT",
+      "sha256": "b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/idna_adapter-1.2.2/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/idna_adapter-1.2.2/LICENSE-MIT",
+      "sha256": "8b43ce8accd61e9d370b5ca9e9c4f953279b5c239926c62315b40e24df51b726"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/indexmap-2.14.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/indexmap-2.14.0/LICENSE-MIT",
+      "sha256": "ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/inout-0.1.4/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/inout-0.1.4/LICENSE-MIT",
+      "sha256": "304b898acad7f02e03d6d8832d682a3b43ee729ab5d3a069af5a36979083b6b4"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ipnet-2.12.0/LICENSE-APACHE",
+      "sha256": "87d9feb9238c6bd8e0024fc4733b06cff036f89f36d93b7df1c8a0549bbb7a5b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ipnet-2.12.0/LICENSE-MIT",
+      "sha256": "47dc9ff29128ddfb4d6a0435383c9f89120bc374dbcc1dd00b933a0b28aa7865"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/is_terminal_polyfill-1.70.2/LICENSE-APACHE",
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/is_terminal_polyfill-1.70.2/LICENSE-MIT",
+      "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/itoa-1.0.18/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/itoa-1.0.18/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/lazy_static-1.5.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/lazy_static-1.5.0/LICENSE-MIT",
+      "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/libc-0.2.189/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/libc-0.2.189/LICENSE-MIT",
+      "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/litemap-0.8.2/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/log-0.4.33/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/log-0.4.33/LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/matchers-0.2.0/LICENSE",
+      "sha256": "a47129d738752a6ae52247fea645b42cb320d19e9327f1eb2d1a7f99d9455ad3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/memchr-2.8.3/COPYING",
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/memchr-2.8.3/LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/mio-1.2.2/LICENSE",
+      "sha256": "07919255c7e04793d8ea760d6c2ce32d19f9ff02bdbdde3ce90b1e1880929a9b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/nu-ansi-term-0.50.3/LICENSE",
+      "sha256": "284465860407420254e39be4e1bdcaaf2e7f2d18e06f9bab75bc75341a5d8501"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/once_cell-1.21.4/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/once_cell-1.21.4/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/percent-encoding-2.3.2/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/percent-encoding-2.3.2/LICENSE-MIT",
+      "sha256": "b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/pin-project-lite-0.2.17/LICENSE-APACHE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/pin-project-lite-0.2.17/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/potential_utf-0.1.5/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ppv-lite86-0.2.21/LICENSE-APACHE",
+      "sha256": "0218327e7a480793ffdd4eb792379a9709e5c135c7ba267f709d6f6d4d70af0a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ppv-lite86-0.2.21/LICENSE-MIT",
+      "sha256": "4cada0bd02ea3692eee6f16400d86c6508bbd3bafb2b65fed0419f36d4f83e8f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/proc-macro2-1.0.107/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/proc-macro2-1.0.107/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/quote-1.0.47/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/quote-1.0.47/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand-0.8.7/COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand-0.8.7/LICENSE-APACHE",
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand-0.8.7/LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand-0.9.5/COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand-0.9.5/LICENSE-APACHE",
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand-0.9.5/LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_chacha-0.3.1/COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_chacha-0.3.1/LICENSE-APACHE",
+      "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_chacha-0.3.1/LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_chacha-0.9.0/COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_chacha-0.9.0/LICENSE-APACHE",
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_chacha-0.9.0/LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_core-0.6.4/COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_core-0.6.4/LICENSE-APACHE",
+      "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_core-0.6.4/LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_core-0.9.5/COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_core-0.9.5/LICENSE-APACHE",
+      "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rand_core-0.9.5/LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/regex-automata-0.4.16/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/regex-automata-0.4.16/LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/regex-syntax-0.8.11/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/regex-syntax-0.8.11/LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ring-0.17.14/LICENSE",
+      "sha256": "b3d734001a94efff3579978d953391aa7115f877657d25eb54037a43875d078a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ring-0.17.14/LICENSE-BoringSSL",
+      "sha256": "005fc765ddc5115da796cca915baa9557abae13ff35e0a47c47affc56f6c414d"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/ring-0.17.14/LICENSE-other-bits",
+      "sha256": "f025ccfb7dfb6bdfedc75ca0f67acc69e6fb4998143d834f7c2f38a29989680f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rustls-0.23.46/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rustls-0.23.46/LICENSE-ISC",
+      "sha256": "7cfafc877eccc46c0e346ccbaa5c51bb6b894d2b818e617d970211e232785ad4"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rustls-0.23.46/LICENSE-MIT",
+      "sha256": "709e3175b4212f7b13aa93971c9f62ff8c69ec45ad8c6532a7e0c41d7a7d6f8c"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rustls-pki-types-1.15.1/LICENSE-APACHE",
+      "sha256": "45fd05c4865e7c350b98ad7ac50e1b15462d49af4a91e9b0c9dd933dc9a69742"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rustls-pki-types-1.15.1/LICENSE-MIT",
+      "sha256": "9117d922e667125508dde62b02c1f57ed22f5ad21eb536aa2e2d99e1c796e639"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/rustls-webpki-0.103.15/LICENSE",
+      "sha256": "5b698ca13897be3afdb7174256fa1574f8c6892b8bea1a66dd6469d3fe27885a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/serde-1.0.229/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/serde-1.0.229/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/serde_core-1.0.229/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/serde_core-1.0.229/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/sha1-0.10.7/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/sha1-0.10.7/LICENSE-MIT",
+      "sha256": "b4eb00df6e2a4d22518fcaa6a2b4646f249b3a3c9814509b22bd2091f1392ff1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/sha2-0.10.9/LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/sha2-0.10.9/LICENSE-MIT",
+      "sha256": "b4eb00df6e2a4d22518fcaa6a2b4646f249b3a3c9814509b22bd2091f1392ff1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/sharded-slab-0.1.7/LICENSE",
+      "sha256": "eafbfa606bc005ed7fd2f623d65af17ffe4ef7c017221ac14405bf4140771ea9"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/shlex-2.0.1/LICENSE-APACHE",
+      "sha256": "553fffcd9b1cb158bc3e9edc35da85ca5c3b3d7d2e61c883ebcfa8a65814b583"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/shlex-2.0.1/LICENSE-MIT",
+      "sha256": "4455bf75a91154108304cb283e0fea9948c14f13e20d60887cf2552449dea3b1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/signal-hook-registry-1.4.8/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/signal-hook-registry-1.4.8/LICENSE-MIT",
+      "sha256": "503558bfefe66ca15e4e3f7955b3cb0ec87fd52f29bf24b336af7bd00e946d5c"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/slab-0.4.12/LICENSE",
+      "sha256": "8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/smallvec-1.15.2/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/smallvec-1.15.2/LICENSE-MIT",
+      "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/socket2-0.6.5/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/socket2-0.6.5/LICENSE-MIT",
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/stable_deref_trait-1.2.1/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/stable_deref_trait-1.2.1/LICENSE-MIT",
+      "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/strsim-0.11.1/LICENSE",
+      "sha256": "1e697ce8d21401fbf1bddd9b5c3fd4c4c79ae1e3bdf51f81761c85e11d5a89cd"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/subtle-2.6.1/LICENSE",
+      "sha256": "d1fc1bc0d155df60b2e7705b6b2ae02a05c96f948e1cec6e2fb86360b09f346b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/syn-2.0.119/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/syn-2.0.119/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/syn-3.0.3/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/syn-3.0.3/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/synstructure-0.13.2/LICENSE",
+      "sha256": "219920e865eee70b7dcfc948a86b099e7f4fe2de01bcca2ca9a20c0a033f2b59"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/thiserror-1.0.69/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/thiserror-1.0.69/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/thiserror-impl-1.0.69/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/thiserror-impl-1.0.69/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/thread_local-1.1.10/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/thread_local-1.1.10/LICENSE-MIT",
+      "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tinystr-0.8.3/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-1.53.1/LICENSE",
+      "sha256": "253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-macros-2.7.2/LICENSE",
+      "sha256": "0b83dc40cba89b9922bb84b0a9c7d2768ce37c1d7e138b7424fd4549915778c9"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-rustls-0.26.4/LICENSE-APACHE",
+      "sha256": "cc117d90b498b32b11a886f279b359da16a73c3b01efbb2f5cc004b20262334e"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-rustls-0.26.4/LICENSE-MIT",
+      "sha256": "e20fa2b8e0a2565f24a792b94b4bf4b6c2b9d36f781d8a9516e218a036e6677a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-socks-0.5.3/LICENSE",
+      "sha256": "a0bb5ec9a11d4b34412e0b9867c01f0cc63f5935ab20a087798201b910be5aa1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-tungstenite-0.24.0/LICENSE",
+      "sha256": "fdd55e2b2da854b0fbdc1e607df7c2ba1e1ebf91ecb77c515511ebeef972bc8f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tokio-util-0.7.18/LICENSE",
+      "sha256": "253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tracing-0.1.44/LICENSE",
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tracing-attributes-0.1.31/LICENSE",
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tracing-core-0.1.36/LICENSE",
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tracing-log-0.2.0/LICENSE",
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tracing-subscriber-0.3.23/LICENSE",
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tungstenite-0.24.0/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/tungstenite-0.24.0/LICENSE-MIT",
+      "sha256": "7fea0ee51a4ca5d5cea7464135fd55e8b09caf3a61da3d451ac8a22af95c033f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/typenum-1.20.1/LICENSE",
+      "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/typenum-1.20.1/LICENSE-APACHE",
+      "sha256": "516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/typenum-1.20.1/LICENSE-MIT",
+      "sha256": "a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/unicode-ident-1.0.24/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/unicode-ident-1.0.24/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/unicode-ident-1.0.24/LICENSE-UNICODE",
+      "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/untrusted-0.9.0/LICENSE.txt",
+      "sha256": "7abd9b6960dcf7d4d0a48606a5b71bfe37d472db68d70637f3a58a56785f1621"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/url-2.5.8/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/url-2.5.8/LICENSE-MIT",
+      "sha256": "b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf-8-0.7.6/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf-8-0.7.6/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf8_iter-1.0.4/COPYRIGHT",
+      "sha256": "c30152c94a6d75e021adbc52b3a52470366a46edb917e17deae3259251af244c"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf8_iter-1.0.4/LICENSE-APACHE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf8_iter-1.0.4/LICENSE-MIT",
+      "sha256": "3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf8parse-0.2.2/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/utf8parse-0.2.2/LICENSE-MIT",
+      "sha256": "e4c9b06fa850cb9b540a5e400e9f6394cf15efcf4098144de477d1d3dae10150"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/version_check-0.9.5/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/version_check-0.9.5/LICENSE-MIT",
+      "sha256": "b7e650f3fce5c53249d1cdc608b54df156a97edd636cf9d23498d0cfe7aec63e"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/webpki-roots-0.26.11/LICENSE",
+      "sha256": "e271993808fec50ab29350b39539cdec611a9103f827e0aa26d61da70e2d33f8"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/webpki-roots-1.0.9/LICENSE",
+      "sha256": "e271993808fec50ab29350b39539cdec611a9103f827e0aa26d61da70e2d33f8"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/writeable-0.6.3/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/yoke-0.8.3/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/yoke-derive-0.8.2/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerocopy-0.8.55/LICENSE-APACHE",
+      "sha256": "9d185ac6703c4b0453974c0d85e9eee43e6941009296bb1f5eb0b54e2329e9f3"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerocopy-0.8.55/LICENSE-BSD",
+      "sha256": "83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerocopy-0.8.55/LICENSE-MIT",
+      "sha256": "1a2f5c12ddc934d58956aa5dbdd3255fe55fd957633ab7d0d39e4f0daa73f7df"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerofrom-0.1.8/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerofrom-derive-0.1.7/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zeroize-1.9.0/LICENSE-APACHE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zeroize-1.9.0/LICENSE-MIT",
+      "sha256": "8c7516d4b27b1e495be5e38b612298b63de48d05f49cdac94f70f3cd70f8864b"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerotrie-0.2.4/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerovec-0.11.6/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+    },
+    {
+      "path": "platform/packages/tgws/redist/rust/zerovec-derive-0.11.3/LICENSE",
+      "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
     },
     {
       "path": "platform/packages/tgws/test.py",
@@ -949,6 +2251,10 @@
       "sha256": "c9efcc490a1f83dc9b747324c8432225b8d9a58521d3947a85b996250a22efce"
     },
     {
+      "path": "platform/packages/zapret/NOTICE",
+      "sha256": "6785c5cc65f472f95163ae3edd2c98c4c4fa7afa432578e28c255cae71addf89"
+    },
+    {
       "path": "platform/packages/zapret/adapter/go.mod",
       "sha256": "4a3abc3ea6b02408796d7ac552526ee7a9058feb1bc1e16f229b83e1903a749e"
     },
@@ -982,7 +2288,7 @@
     },
     {
       "path": "platform/packages/zapret/manifest.json",
-      "sha256": "28490453cb971dcf24efee35e53f66c9048bd3e9a9a10ac893a4c00af9501c40"
+      "sha256": "f05dd1f29839888d8e2d19c92222857f1b36b71a3449028107a2d5f1b153d443"
     },
     {
       "path": "platform/packages/zapret/page.js",
@@ -1011,6 +2317,10 @@
     {
       "path": "platform/packages/zapret/view.py",
       "sha256": "9feb6d769e32b16993b4ce8b26035991228b7dbe447c2b174d214a9a9cf6daaf"
+    },
+    {
+      "path": "platform/packages/zapret2/README.md",
+      "sha256": "00a0995154b7b727c9f2fc157e4f2a5378fbd67ef26c9900bf196f0c3e696800"
     },
     {
       "path": "platform/packages/zapret2/control.go",
@@ -1073,6 +2383,10 @@
       "sha256": "6efdf8a41f28ab1164c556487ab74a006174a937458acd468442cc5845139c60"
     },
     {
+      "path": "platform/procowner/README.md",
+      "sha256": "6383fa633df9725a586e43fc021ab46f0303b4c0181b990ad9c24fb5a06a06d8"
+    },
+    {
       "path": "platform/procowner/executable.go",
       "sha256": "f95aac67c9b871e7c13910ffeb957d63dbc40314e5a98d7751c4a25f2ee4dda9"
     },
@@ -1093,6 +2407,10 @@
       "sha256": "b483083ffd0715caa2b5b41ac72b1a3023d6651f321205efe742b598b8b45976"
     },
     {
+      "path": "platform/settings.gradle.kts",
+      "sha256": "b35fae3b26334c516625d54d2f28ed68f56ff4fe8092032cd3f8306a7d8dbdb7"
+    },
+    {
       "path": "platform/tests/capture_log.py",
       "sha256": "cdc399c8e8d858344a38c4c854dbe8d48f79ddbac80ad20c511ad4baaf7cc83f"
     },
@@ -1110,11 +2428,11 @@
     },
     {
       "path": "platform/tests/local_page.mjs",
-      "sha256": "a8da14ba42e7498541feffa09aae056753b80df7925f98c478e83235541f05c1"
+      "sha256": "92f660bffda403b10b76521615dfeff450a2a4f2c2cb28fe86d419e68a29a04d"
     },
     {
       "path": "platform/tests/platform_page.mjs",
-      "sha256": "bb1a8d3c94f274c7b29fd616a4d05cd82856652261b68405db15b480cd21829b"
+      "sha256": "5d9c10bea7b30cb53ebf4bcbaffe248339820dd9252ac4c3c6dd6578d7df59da"
     },
     {
       "path": "platform/tests/prepare_worker_fixture.py",
@@ -1133,6 +2451,26 @@
       "sha256": "92d08fd35138cc63fb388e4de919d93ea35c5d177700262d89d35e9ab25504b1"
     },
     {
+      "path": "platform/tethering/README.md",
+      "sha256": "915909f3f31a29fb2eb52317e0a10e0b674567f7f876e6dad17b46487c3cf542"
+    },
+    {
+      "path": "platform/tethering/current.go",
+      "sha256": "db7c1f0de754006fc798fa9afa07bc1af4d7deb74f46ac0158982065661e3147"
+    },
+    {
+      "path": "platform/tethering/current_test.go",
+      "sha256": "0d2266445af6834bd1c04989a74f445bbdae92ecafb235d2a63254c133384dd5"
+    },
+    {
+      "path": "platform/tethering/go.mod",
+      "sha256": "3d13769d6ae068eeef65c566e0f7c96a1b65ea3de26e71b132646b0d9247dc6d"
+    },
+    {
+      "path": "platform/tethering/inventory.go",
+      "sha256": "a673d10ad8271f6f7ae6ba2fedcf950f2483826ceb032e2548f5153fb8c205ee"
+    },
+    {
       "path": "platform/tools/build-backend.sh",
       "sha256": "0f0a37918bd4ce303f415257b9380b65dfbf42ad0cc8acb188bca9379c18035c"
     },
@@ -1145,12 +2483,28 @@
       "sha256": "515ac093f1179717e445992ed053da80cd8e511c281b751252b1de8a530c9051"
     },
     {
+      "path": "platform/tools/publish_component.py",
+      "sha256": "3a31375803451fe778d736b01a7a0217fd533ec9c301cd8528fb54fdd8aa246e"
+    },
+    {
       "path": "platform/tools/sync-ui.py",
       "sha256": "805de3e4244a7aa19838b90b7470538c7efd3b1c68fe8ddeb94f95b908020aee"
     },
     {
+      "path": "platform/tools/test_publish_component.py",
+      "sha256": "4f4aefc3b1d58f763905ec3a1cf4dca52b15d151c8d46d21e1ce1dd930d4773a"
+    },
+    {
       "path": "platform/tools/tg-probe/main.go",
       "sha256": "0665aa800ef511619bdf9e05c8cbc08adfe245e9468b4ce370f496e418dd83c5"
+    },
+    {
+      "path": "third_party/licenses/DNSCrypt-Proxy-LICENSE",
+      "sha256": "df79be79d89973e01fbcdfff58609e0948b95712354ec8f8c79079d47b92d7cf"
+    },
+    {
+      "path": "third_party/licenses/Go-LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
     },
     {
       "path": "third_party/licenses/StressOzz-LICENSE",
@@ -1165,14 +2519,8 @@
       "sha256": "161d23808f8995e969bf5ab7c67061e188419faea4ed9769325f8eab04360248"
     },
     {
-      "path": "third_party/licenses/DNSCrypt-Proxy-LICENSE",
-      "sha256": "df79be79d89973e01fbcdfff58609e0948b95712354ec8f8c79079d47b92d7cf"
+      "path": "tools/verify_release.py",
+      "sha256": "85ca55034809037f354593285e414180d12bfaa4a8593208506e4aace8aed09c"
     }
-  ],
-  "generated": [
-    "README.md",
-    ".gitignore",
-    ".github/workflows/checks.yml",
-    "PUBLICATION_FILES.json"
   ]
 }

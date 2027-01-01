@@ -7,9 +7,9 @@
   "MinManager": 1,
   "MinSDK": 30,
   "ABI": "arm64-v8a",
-  "License": "MIT, Apache-2.0",
-  "Version": "0.1.8-dev",
-  "Revision": 9,
+  "License": "GPL-3.0-only, MIT, Apache-2.0, BSD-3-Clause, ISC, Unicode-3.0, CDLA-Permissive-2.0",
+  "Version": "0.1.9-dev",
+  "Revision": 10,
   "Core": "tg-ws-proxy-rs 2.9.1",
   "Resources": [
     "tcp:1443",

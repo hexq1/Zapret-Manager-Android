@@ -24,6 +24,13 @@ def check(payload,data):
             assert state.get('url')==url,(name,state)
             assert call('config')==state
         assert call('save','google','2001:db8::1')['ip']=='2001:db8::1'
+        assert len(providers)==28 and all('yandex' not in (k+' '+v).lower() for k,v in providers.items())
+        page=(payload/'resources/page.js').read_text().lower()
+        assert 'yandex' not in page and 'яндекс' not in page and '77.88.' not in page
+        wire=bytes([2])+bytes(8)+bytes([13])+b'192.0.2.2:443'+bytes([0,15])+b'example.invalid'+bytes([10])+b'/dns-query'
+        custom='sdns://'+base64.urlsafe_b64encode(wire).decode().rstrip('=')
+        assert call('save',custom).get('url')=='https://example.invalid/dns-query'
+        assert tomllib.loads(path.read_text())['static']['custom']['stamp']==custom
         invalid=[('unknown','192.0.2.1'),('google',''),('google','127.0.0.1'),('google','invalid'),('sdns://bad',)]
     else:
         port=5354

@@ -87,7 +87,7 @@ func rpc() result {
 		if tool == "doh" && len(q.Args) == 2 {
 			value = provider(q.Args[0], q.Args[1])
 		}
-		if tool == "dnscrypt" && len(q.Args) == 1 {
+		if len(q.Args) == 1 {
 			value = strings.TrimSpace(q.Args[0])
 		}
 		if _, ok := decode(value); !ok {

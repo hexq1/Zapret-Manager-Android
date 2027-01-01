@@ -7,6 +7,7 @@ import (
 	"errors"
 	"os/exec"
 	"path/filepath"
+	"regexp"
 	"strconv"
 	"strings"
 	"time"
@@ -58,11 +59,28 @@ func nativeCatalog(ctx context.Context) ([]resolverRecord, error) {
 	return records, nil
 }
 
+var excludedMention = regexp.MustCompile(`(?i)(?:,?\s+(?:and|or)\s+)?yandex|яндекс(?:а)?`)
+
+// Apply only after the native engine has verified the source signatures.
+// Keep the signed caches intact and leave manually supplied stamps alone.
+func filteredCatalog(records []resolverRecord) []resolverRecord {
+	out := make([]resolverRecord, 0, len(records))
+	for _, r := range records {
+		name := strings.ToLower(r.Name)
+		if strings.Contains(name, "yandex") || strings.Contains(name, "яндекс") {
+			continue
+		}
+		r.Description = excludedMention.ReplaceAllString(r.Description, "")
+		out = append(out, r)
+	}
+	return out
+}
+
 func catalogPage(records []resolverRecord, query, proto string, page int) result {
 	counts := map[string]int{}
 	found := []resolverRecord{}
 	query = strings.ToLower(query)
-	for _, r := range records {
+	for _, r := range filteredCatalog(records) {
 		counts[r.Proto]++
 		if proto != "" && r.Proto != proto {
 			continue

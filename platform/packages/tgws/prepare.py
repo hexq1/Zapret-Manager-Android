@@ -27,6 +27,19 @@ def build(out,linux=None):
     (out/'resources/page.js').write_text(page.replace('/* LINKS */',links))
     for name in ('StressOzz-LICENSE','StressOzz-NOTICE','TG-WS-Proxy-Rust-LICENSE'):
         shutil.copyfile(module/'licenses'/name,out/'licenses'/name)
+    # Redistribution notices are reviewed against the pinned native core and
+    # linked Go modules; never silently omit copyleft or dependency licenses.
+    import json
+    redist=here/'redist'
+    notices=json.loads((redist/'SOURCE.json').read_text())
+    if notices['NativeSHA256']!='1e4b6189fda803ba2d7d616f19ed478be6be2ce18cedd15611eae8c2f8b66e98':
+        raise ValueError('Review redistribution provenance')
+    for name,digest in notices['Files'].items():
+        source=redist/name
+        if source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest()!=digest:
+            raise ValueError('Redistribution notice changed: '+name)
+        target=out/'licenses'/name;target.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(source,target)
     def original(name):
         return sp.check_output(['git','-C',repo,'show','63ab4dd:standalone/module/lib/'+name],text=True)
     for name in ('process.sh','root-compat.sh'):
