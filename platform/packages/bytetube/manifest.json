@@ -1,0 +1,8 @@
+{
+  "ID":"bytetube","Name":"ByeTube","Description":"Локальный SOCKS5-прокси ByeDPI для проверки стратегий. Автоматический перехват пока недоступен.",
+  "Schema":1,"API":1,"MinManager":1,"MinSDK":30,"ABI":"arm64-v8a",
+  "License":"MIT, Apache-2.0","Version":"0.1.1-dev","Revision":2,"Core":"ByeDPI 306b65d",
+  "Resources":["tcp:1088","udp:1088"],"Dependencies":{},"InstallConflicts":["mixomo"],
+  "Pages":[{"Title":"ByeTube","Icon":"bolt","Module":"resources/page.js"}],
+  "RPC":["config","strategy","domains","test_list"],"ExclusiveRPC":["strategy","test_list"]
+}

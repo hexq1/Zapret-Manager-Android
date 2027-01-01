@@ -1,0 +1,4 @@
+# SOURCE.json hashes these upstream bytes; Minisign authenticates the lists.
+* -text
+# Upstream's final blank lines are signed data, not a local formatting change.
+*.md -whitespace

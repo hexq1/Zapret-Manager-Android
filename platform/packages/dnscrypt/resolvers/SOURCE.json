@@ -1,0 +1,17 @@
+{
+  "Repository": "https://github.com/DNSCrypt/dnscrypt-resolvers",
+  "Revision": "67708be993d13d580c4f85771ded134301207eda",
+  "MinisignKey": "RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3",
+  "Files": {
+    "LICENSE": "bf4c839571526fb831ab2c693f8b51e00c3fd894ffc1da44439a001921d7a8d6",
+    "minisign.pub": "d0da7d1a3369f017d52757bf4db12362e4cb600ed61ad2b4600e3e9331ba96a2",
+    "odoh-relays.md": "f4718be434cc838e929aa10d4f3cb18d645f8ae4bcfa09ba3f88c4906cd70652",
+    "odoh-relays.md.minisig": "aaecd93ddc84beb97bf7544a211dc38cabab018bba81c8e65665f29c4de0197d",
+    "odoh-servers.md": "41ad467b4674fe8dbaa583f6beb99a1cb6676e383d1f411f9bacbf751a650400",
+    "odoh-servers.md.minisig": "c49166c5b488a43f95e18f02415a3e69a975d5a9071ec4603fa21f39b8f97ef3",
+    "public-resolvers.md": "4ff3b79526558c4f38e76d1eda8d996fb892cad9c505433e254bf41d5fce8e2c",
+    "public-resolvers.md.minisig": "a82951bca57184c0f3ca69e73ac2b4ba1a33bec2d01c25b9fbe4c4ebaaabd8c7",
+    "relays.md": "a11e635f7593cd04488c9d47dfd80b577aee94a2cf93b2659a25582d2bb4ed1a",
+    "relays.md.minisig": "e3dae1ac3f7d22401577be9c38be861b4e5316faabbd22ea7e979844b6a2c58d"
+  }
+}

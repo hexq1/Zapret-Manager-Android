@@ -1,0 +1,13 @@
+<!-- StressOzz 2026, Apache-2.0. logo() polygons converted to paths. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="40dp" android:height="40dp" android:viewportWidth="1250" android:viewportHeight="1250">
+    <path android:pathData="M455,170 1072,118 1215,25 688,615 25,1235 735,338 262,383Z" android:strokeColor="#0a0a0a" android:strokeWidth="22" android:strokeLineJoin="miter">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startY="25" android:endY="1235" android:startX="0" android:endX="0" android:startColor="#00b6ff" android:endColor="#0090ff"/>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M1025,462 722,860 1215,800 1005,1022 315,1095Z" android:strokeColor="#0a0a0a" android:strokeWidth="22" android:strokeLineJoin="miter">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startY="462" android:endY="1095" android:startX="0" android:endX="0" android:startColor="#00b6ff" android:endColor="#0090ff"/>
+        </aapt:attr>
+    </path>
+</vector>

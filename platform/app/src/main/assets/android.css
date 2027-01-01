@@ -1,0 +1,55 @@
+.zm-wrap { margin:auto; max-width:900px }
+.zm-card, .zmw-modal, .zmw-titles { min-width:0; overflow-wrap:anywhere }
+.zm-card p, .zmw-modal p { line-height:1.55; white-space:pre-line }
+.zm-card p:last-child, .zm-card .zm-actions:last-child { margin-bottom:0 }
+.zm-card .zm-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between }
+.zm-card .zm-row > * { min-width:0; max-width:100% }
+.zm-card .zm-actions { gap:8px }
+#zmw-view .cbi-button, .zmw-modal .cbi-button { min-height:42px; white-space:normal }
+.zm-card input:not([type=checkbox]),.zm-card select,.zm-card textarea {
+  width:100%; min-height:44px; margin:6px 0 12px; color:var(--text); background:var(--input-bg);
+  border:1px solid var(--border-2); border-radius:var(--radius-sm); padding:10px; font:inherit
+}
+.zm-card textarea, .zm-card pre, .zmw-modal pre { font:13px/1.6 var(--mono); white-space:pre-wrap; overflow-wrap:anywhere }
+.zm-card input[type=checkbox] { width:21px; height:21px; vertical-align:middle }
+.zm-card label { display:block; margin-top:10px }
+.zm-card a { color:var(--a1); text-decoration:none; font-weight:600 }
+.zm-card a svg { margin-right:8px; vertical-align:middle }
+.zm-card hr { border:0; border-top:1px solid var(--border); margin:16px 0 }
+.zm-card .fault { color:var(--danger,#d34848) }
+#progress { position:fixed; z-index:9999; inset:auto 12px 16px; border-radius:14px; padding:16px;
+  color:var(--text); background:var(--surface-solid); box-shadow:var(--shadow); border:1px solid var(--border) }
+#progress progress { width:100%; display:block; margin-top:6px }
+.zmw-nav-item[hidden],.zmw-nav-group[hidden] {display:none!important}
+.zmw-view:focus { outline:none }
+.zmw-shell .zmw-main { min-width:0 }
+.zmw-foot { text-align:center }
+.zm-card a {display:inline-flex; align-items:center; padding:6px 0}
+.zm-card .zm-actions a {margin-right:8px}
+.zm-card .zm-log {overflow-wrap:anywhere; max-height:65vh}
+.zm-card textarea:disabled {opacity:.75}
+.zmw-modal .zm-actions {margin-bottom:0}
+.zm-overview { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:14px 0 }
+.zm-overview-stat { display:flex; flex-direction:column; justify-content:space-between; gap:8px; border-left:3px solid var(--a1); padding-left:9px }
+.zm-overview-stat span { font-size:13px; line-height:1.35 }
+.zm-overview-stat b { font-size:clamp(16px,4vw,23px); font-variant-numeric:tabular-nums }
+.zm-memory { width:100%; height:12px; accent-color:var(--a1) }
+@media(max-width:355px){.zm-overview { grid-template-columns:1fr }.zm-overview-stat { flex-direction:row;align-items:center }}
+
+/* Only the rows scroll. Search, filters and batch operations stay in view. */
+.zm-card.app-picker { padding:12px }
+.app-controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; align-items:center }
+.app-controls > :is(input,small) { grid-column:1/-1 }
+.zm-card.app-picker .app-controls :is(input,select) { min-width:0; margin:0; padding:6px; font-size:14px }
+.app-controls .cbi-button { padding:4px; font-size:12px; min-width:0 }
+.app-list { max-height:clamp(170px,42dvh,500px); overflow:auto; margin:8px 0; border-block:1px solid var(--border-2) }
+.zm-card .app-row { display:flex; align-items:center; gap:9px; margin:0; padding:7px 0; cursor:pointer }
+.app-row + .app-row { border-top:1px solid var(--border) }
+.app-row span { flex:1; min-width:0; overflow-wrap:anywhere; font-size:14px }
+.app-row small { display:block; opacity:.78; font-size:11px }
+.zm-card .app-row input[type=checkbox] { appearance:none; flex:none; margin:0; width:36px; height:21px;
+  border-radius:12px; background:#777f8d; padding:3px; cursor:pointer }
+.app-row input::after { content:''; display:block; background:white; width:15px; height:15px; border-radius:50% }
+.zm-card .app-row input[type=checkbox]:checked { background:var(--a1) }
+.app-row input:checked::after { transform:translateX(15px) }
+.app-picker [role=status] { font-size:13px; margin-bottom:8px }

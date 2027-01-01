@@ -1,0 +1,28 @@
+{
+  "sec": "main",
+  "mode": "links",
+  "links": "socks5://127.0.0.1:24168#One\nsocks5://127.0.0.1:24169#Two",
+  "domains": "example.test",
+  "subnets": "192.0.2.77/32",
+  "own_on": true,
+  "refs": {
+    "c": []
+  },
+  "bypass": {
+    "domains": "direct.test"
+  },
+  "dns": {
+    "type": "udp",
+    "servers": [
+      "77.88.8.8",
+      "9.9.9.9"
+    ],
+    "bootstraps": [
+      "77.88.8.8"
+    ],
+    "pool": "fallback"
+  },
+  "g": {
+    "kill": true
+  }
+}

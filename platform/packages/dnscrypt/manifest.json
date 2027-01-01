@@ -1,0 +1,41 @@
+{
+  "ID": "dnscrypt",
+  "Name": "DNSCrypt Proxy",
+  "Description": "DNSCrypt, DoH и ODoH: официальный подписанный каталог, серверы, ретрансляторы и штатный автоматический выбор.",
+  "Schema": 1,
+  "API": 1,
+  "MinManager": 1,
+  "MinSDK": 30,
+  "ABI": "arm64-v8a",
+  "License": "ISC, Unlicense, BSD-3-Clause, CC-BY-4.0",
+  "Version": "0.1.3-dev",
+  "Revision": 4,
+  "Core": "dnscrypt-proxy 2.1.22",
+  "Resources": [
+    "dns",
+    "tcp:5354",
+    "udp:5354"
+  ],
+  "Dependencies": {},
+  "Pages": [
+    {
+      "Title": "DNSCrypt Proxy",
+      "Icon": "shield",
+      "Module": "resources/page.js"
+    }
+  ],
+  "RPC": [
+    "catalog",
+    "config",
+    "save",
+    "probe",
+    "profile",
+    "profile_save",
+    "profile_rollback"
+  ],
+  "ExclusiveRPC": [
+    "save",
+    "profile_save",
+    "profile_rollback"
+  ]
+}

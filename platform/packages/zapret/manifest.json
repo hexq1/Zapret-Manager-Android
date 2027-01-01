@@ -1,0 +1,11 @@
+{
+  "ID":"zapret","Name":"Zapret","Description":"Обход DPI-блокировок · стратегии, YouTube, Discord, игры и списки.",
+  "Schema":1,"API":1,"MinManager":1,"MinSDK":30,"ABI":"arm64-v8a",
+  "License":"MIT, Apache-2.0, GPL-3.0, LGPL, GPL-2.0, BSD",
+  "Version":"1.0.2-dev","Revision":3,"Core":"v72.13-6-g5fa754d",
+  "Resources":["dpi","nfqueue:23101","firewall:ZM_PKG_Z1"],
+  "Conflicts":["zapret2"],"Dependencies":{},"Maintenance":true,
+  "Pages":[{"Title":"Zapret","Icon":"bolt","Module":"resources/page.js","Translations":{"ru":{"Title":"Zapret"},"en":{"Title":"Zapret"}}}],
+  "RPC":["status","catalog","game","discord","parameters","ports","list","lists","test_status","results","cancel","ts","diagnostics","apps","test","test_config","select","pending","save_parameters","save_ports","option","profile","uids","save_list","restore"],
+  "ExclusiveRPC":["test"]
+}

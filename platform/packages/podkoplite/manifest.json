@@ -1,0 +1,12 @@
+{
+  "ID":"podkoplite","Name":"PodKapot","Description":"Редактор подписок, серверов и правил PodKapot. В этой сборке перехват трафика недоступен.",
+  "Schema":1,"API":1,"MinManager":1,"MinSDK":30,"ABI":"arm64-v8a",
+  "License":"Apache-2.0, GPL-2.0, GPL-3.0+, LGPL-2.1",
+  "Version":"0.1.5-dev","Revision":6,"Core":"podkop-exp 5a242015",
+  "EditorOnly":true,
+  "Resources":["tun"],"Dependencies":{},
+  "InstallConflicts":["steer","forkozz","netshift","doh","podkop"],
+  "Pages":[{"Title":"PodKapot","Icon":"layers","Module":"resources/page.js"}],
+  "RPC":["pl_get","pl_save","pl_services","pl_srv","pl_ping","pl_action","pl_apps","pl_apps_save","pl_apps_clear","pl_apps_check"],
+  "ExclusiveRPC":["pl_save","pl_action","pl_apps_save","pl_apps_clear"]
+}

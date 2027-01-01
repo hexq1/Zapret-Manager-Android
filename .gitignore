@@ -1,0 +1,11 @@
+**/build/
+**/dist/
+**/.gradle/
+**/__pycache__/
+**/local.properties
+*.key
+.env*
+AGENTS.md
+STATUS.md
+RESUME.md
+PROJECT_STATUS.md

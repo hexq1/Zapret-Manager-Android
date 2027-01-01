@@ -1,0 +1,41 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "udp",
+        "tag": "primary",
+        "server": "1.1.1.1"
+      }
+    ],
+    "final": "primary"
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "interface_name": "zm-forkozz",
+      "address": ["172.29.231.1/30"],
+      "mtu": 1400,
+      "auto_route": false,
+      "stack": "gvisor"
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {"action": "sniff"},
+      {"protocol": "dns", "action": "hijack-dns"}
+    ],
+    "final": "direct",
+    "auto_detect_interface": true,
+    "default_domain_resolver": "primary"
+  }
+}

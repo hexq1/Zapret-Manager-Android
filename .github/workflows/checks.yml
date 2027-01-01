@@ -1,0 +1,15 @@
+name: Source checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: go test ./...
+        working-directory: platform/core
+      - run: go test ./...
+        working-directory: platform/androidapps
+      - run: go test ./...
+        working-directory: platform/procowner

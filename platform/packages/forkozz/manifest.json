@@ -1,0 +1,11 @@
+{
+  "ID":"forkozz","Name":"Forkozz","Description":"Выбранные сервисы идут через ваш сервер или подписку. Остальное — напрямую.",
+  "Schema":1,"API":1,"MinManager":1,"MinSDK":30,"ABI":"arm64-v8a",
+  "License":"Apache-2.0, GPL-2.0, LGPL-2.1, GPL-3.0+, ISC, MIT",
+  "Version":"0.1.4-dev","Revision":5,"Core":"1.14.10-extended-2.7.6",
+  "Resources":["tun","routes:23162","tcp:23163"],
+  "InstallConflicts":["steer","netshift","mixomo","doh","podkoplite","podkop","podkop-plus","passwall","passwall2","nextdns","tachyon","forkop","forkop-x"],
+  "Dependencies":{},"Maintenance":true,
+  "Pages":[{"Title":"Forkozz","Icon":"layers","Module":"resources/page.js"}],
+  "RPC":["status","apps","routing_get","routing_set","diagnostics","cfg","set","secdel","route","servers","probe","select","latency","latmode","nodepol","secstate","stats","conns","hide","home_forget","update_subs","dns_test","profiles","profile_import"]
+}

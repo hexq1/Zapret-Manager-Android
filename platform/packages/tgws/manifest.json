@@ -1,0 +1,58 @@
+{
+  "ID": "tgws",
+  "Name": "Telegram WS Proxy",
+  "Description": "Перехват Telegram для выбранных приложений Android · IPv4. Ручные MTProto/SOCKS5, ссылки и QR-коды.",
+  "Schema": 1,
+  "API": 1,
+  "MinManager": 1,
+  "MinSDK": 30,
+  "ABI": "arm64-v8a",
+  "License": "MIT, Apache-2.0",
+  "Version": "0.1.8-dev",
+  "Revision": 9,
+  "Core": "tg-ws-proxy-rs 2.9.1",
+  "Resources": [
+    "tcp:1443",
+    "tcp:1080"
+  ],
+  "Dependencies": {},
+  "Pages": [
+    {
+      "Title": "Telegram WS Proxy",
+      "Icon": "send",
+      "Module": "resources/page.js"
+    }
+  ],
+  "RPC": [
+    "apps_add",
+    "apps",
+    "apps_save",
+    "apps_clear",
+    "links",
+    "lan",
+    "lan_on",
+    "lan_off"
+  ],
+  "ExclusiveRPC": [
+    "apps_add",
+    "apps",
+    "apps_save",
+    "apps_clear",
+    "links",
+    "lan",
+    "lan_on",
+    "lan_off"
+  ],
+  "Modes": {
+    "apps": [
+      "tcp:21080",
+      "firewall:ZM_TGWS"
+    ],
+    "manual": []
+  },
+  "DefaultMode": "apps",
+  "ModeLabels": {
+    "apps": "Приложения Telegram · IPv4",
+    "manual": "Ручное подключение MTProto/SOCKS5"
+  }
+}

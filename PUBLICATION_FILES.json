@@ -1,0 +1,1178 @@
+{
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "platform/androidapps/activities.go",
+      "sha256": "a1dc3a570449d65fa1dce50118358985f0965a2213cbab3c4a40254cfa2bee92"
+    },
+    {
+      "path": "platform/androidapps/android_test.go",
+      "sha256": "ad3e6aa99d61fb06faa4b8ffc243227779e4d62ceecd3c8d70ef86a97fed74a3"
+    },
+    {
+      "path": "platform/androidapps/apps.go",
+      "sha256": "92b5b49315866c8d40ce4f2c94a1e62c1841a68c6b4bd6d6a5dc64024b16747a"
+    },
+    {
+      "path": "platform/androidapps/apps_test.go",
+      "sha256": "e396e6aa41f4058eb385e338ced1c98466917bebd55b96aa440c34a53481465d"
+    },
+    {
+      "path": "platform/androidapps/go.mod",
+      "sha256": "6b1281b105ee57ecc58a489b568aaff30620e01c38d1725d56c57e9423fe6015"
+    },
+    {
+      "path": "platform/androidapps/selection.go",
+      "sha256": "dee12a6f7d986387c71f61e7f570d4acac3a04d4cbe92e19b22d431591c033dd"
+    },
+    {
+      "path": "platform/androidapps/selection_test.go",
+      "sha256": "160b9bc0619b927636d5043233bb520959c01aa5d0f8521df937ee6b77a9b021"
+    },
+    {
+      "path": "platform/androidapps/store.go",
+      "sha256": "ddab8b5025cd7ada50602b79d799a9bf0d6c755c1c399f9d1a10fd777f846533"
+    },
+    {
+      "path": "platform/app/src/main/AndroidManifest.xml",
+      "sha256": "db92e1318671adf724532212f0712f2c08990ebf9e4fc4482b9cc3d940693ae6"
+    },
+    {
+      "path": "platform/app/src/main/assets/android.css",
+      "sha256": "6dc33e28470ab0b5553c701f7e75382a897d73542bd2169953d7a9cc7750c79c"
+    },
+    {
+      "path": "platform/app/src/main/assets/android.js",
+      "sha256": "3753203e29538e2c710e87afb9436cf173f36b0e0a6786fd13309f8cfd8da59d"
+    },
+    {
+      "path": "platform/app/src/main/assets/app.css",
+      "sha256": "09f0f21b88f95e6d2750392021c66517cf0aef09e6e6ea25c69e6bbc8126ac17"
+    },
+    {
+      "path": "platform/app/src/main/assets/index.html",
+      "sha256": "5776dbc3b72d21e29655ae3b4c555341b29d3fe53736765a5497247dea999ee1"
+    },
+    {
+      "path": "platform/app/src/main/assets/upstream.js",
+      "sha256": "f1b6505cfd92d84528383df2a7216fb573151a514e3c58dc2d56ff46ab226fd9"
+    },
+    {
+      "path": "platform/app/src/main/java/org/zapret/platform/MainActivity.java",
+      "sha256": "053388fccaaaa3dcb98300935a9156169bdb5513d9c430fb8cc8ca5a3eb25608"
+    },
+    {
+      "path": "platform/app/src/main/java/org/zapret/platform/OwnerApplications.java",
+      "sha256": "9f2d839fd76cffeea4e70157270411ca0e2c29dee680e3fa80cdca5cd06a1c7e"
+    },
+    {
+      "path": "platform/app/src/main/res/drawable/zm_logo.xml",
+      "sha256": "bbfe0f502cea8de185f7c18c79d734ff5aa6f46e103ba049868e87157b3c8780"
+    },
+    {
+      "path": "platform/core/capabilities.go",
+      "sha256": "ad1f187ec2d237b906710dcec48acb41f9ebe720d23a9e2e66c2c5a202361f58"
+    },
+    {
+      "path": "platform/core/capabilities_test.go",
+      "sha256": "2fb5184f74da2882605b1f05c72da1fda31c47db9209099c7aa4f92c4f464d4f"
+    },
+    {
+      "path": "platform/core/conflicts.go",
+      "sha256": "02ded1898c29526a1dbde0f0507f01859db4556bb23b2ea8450ad93924921b63"
+    },
+    {
+      "path": "platform/core/controller.go",
+      "sha256": "e4ea590d2d4d0befae6765f8d48e152e74c7ad7b4bb41dc3bb5841f79d43f563"
+    },
+    {
+      "path": "platform/core/editor_test.go",
+      "sha256": "a8f12e6af49abbcd15ee2ba5021310556e94122cf4d9b9bf90b2bfd7c9e8bad9"
+    },
+    {
+      "path": "platform/core/go.mod",
+      "sha256": "4e8ec8e8e3ecabcd813dae1021e0d03bf4a264c3280ff702116ba78bdd15fdf0"
+    },
+    {
+      "path": "platform/core/install_conflicts_test.go",
+      "sha256": "c9cbfaf26f59a073ce1f844ae0a28d21bcedb8856591b9f8aca724248eb7ad87"
+    },
+    {
+      "path": "platform/core/libraries.go",
+      "sha256": "19a080a7a2393fbfd09d77166eb985a17b0989b8ad476e9060144d2893f26f5e"
+    },
+    {
+      "path": "platform/core/libraries_test.go",
+      "sha256": "74c305ea43e66b585a377546f8418ec82bdf1cfe12febac4effe8d1a1a64b00a"
+    },
+    {
+      "path": "platform/core/library_check.go",
+      "sha256": "438cc41af022d8b0dd118e11e6fbe95716857c614da9602ae5d3c9f8a3b0155f"
+    },
+    {
+      "path": "platform/core/library_check_test.go",
+      "sha256": "7d718bc752e4f4033337ecf2e4d2ac7b7b2e50fc27ac2d1a13049a21cd1720af"
+    },
+    {
+      "path": "platform/core/local_package_test.go",
+      "sha256": "3fb24ac2b6a017f1f1203ad3960aacadc842deb52d76b0189a89f6cfb77f2d05"
+    },
+    {
+      "path": "platform/core/main.go",
+      "sha256": "05c91968723fea24c6c1442fc63d9fbd34785bd50c27f3a908ee0a4737482025"
+    },
+    {
+      "path": "platform/core/pages_test.go",
+      "sha256": "9dc22ec5db0774fcefda6f3edd1887d1fd2a015d21d7b015016ff378499a4cea"
+    },
+    {
+      "path": "platform/core/platform_test.go",
+      "sha256": "c1354a8679c44b1cfad968eefc2cab8b51d3782e3b296dfa903d84621899c7ca"
+    },
+    {
+      "path": "platform/core/store.go",
+      "sha256": "4ee227e888dc592b214094d86c83d0a56be0f92f0cabd3a4465a2cf5cd23b511"
+    },
+    {
+      "path": "platform/core/tether_policy_test.go",
+      "sha256": "5eb2e37c8454ba9b8ddda485b9c0acc0adf2a1fabdc8e689f3f95753df485a4b"
+    },
+    {
+      "path": "platform/core/tethering.go",
+      "sha256": "0c9f45da0356ed4492d5c659863fcdfdf3b2b9a14c072b617e0c7e4df481df6c"
+    },
+    {
+      "path": "platform/core/tethering_test.go",
+      "sha256": "cf4b88a949c4806c92e85dee86e693955a807a7c1e24bcd0e8be08f2bea3a55f"
+    },
+    {
+      "path": "platform/module/customize.sh",
+      "sha256": "9e321b0f45e13d82584fba98aca7dbfb6a01d4b7d20e4b8f83451bdf667af6e9"
+    },
+    {
+      "path": "platform/module/service.sh",
+      "sha256": "e097f1b3fe920b8393195dad0d063d7f452171b424cbde4f77c7b9e0afb44922"
+    },
+    {
+      "path": "platform/packages/build-uci.sh",
+      "sha256": "962335282d63736337da0a82d440f1283cc11a6d0bc916dab9e90408eb12bdc4"
+    },
+    {
+      "path": "platform/packages/bytetube/control.go",
+      "sha256": "2e37a32b6005f7b5692d9c129b2bdcf634bff164e19bdc90cce4d6036a9b05e2"
+    },
+    {
+      "path": "platform/packages/bytetube/engine.sh",
+      "sha256": "987bbbd6f1f3e1933e7cc49ff8e44e33857ba1e697e230b58e18715f5853a75a"
+    },
+    {
+      "path": "platform/packages/bytetube/manifest.json",
+      "sha256": "f99c068f928ad7ba38c40c99aaba10bcf2c27e565f3f37f83acfa114c523f79b"
+    },
+    {
+      "path": "platform/packages/bytetube/page.js",
+      "sha256": "4f0ab385a38c039afac0422b0c238b6f974b2bf1874ee00a4a8e0a181060aa74"
+    },
+    {
+      "path": "platform/packages/bytetube/prepare.py",
+      "sha256": "eac4f608819c9fb66c754ad09dcc7d06363caadc4bb01d3cdaa41d0e36e5521b"
+    },
+    {
+      "path": "platform/packages/bytetube/test.py",
+      "sha256": "a59b09637a4b9e637baa297ef5e6f11a4d1c75c68632d1539933247835e3d3c4"
+    },
+    {
+      "path": "platform/packages/dns-common/build.py",
+      "sha256": "b5a6c62b8b25eb39c381a128bc2c5beb28ae8884b749c49b12bdc02df11b000b"
+    },
+    {
+      "path": "platform/packages/dns-common/catalog.go",
+      "sha256": "9ed09d1644f1e9274ec7942b41c32bcd4f99c24dded29c4c5e92fde74bd5150d"
+    },
+    {
+      "path": "platform/packages/dns-common/catalog_data.py",
+      "sha256": "89ac924c125b300131c6c92d2e57a046fa9561454b2a7c9cbd1b57e1508edae3"
+    },
+    {
+      "path": "platform/packages/dns-common/catalog_test.go",
+      "sha256": "4fe569404503d373c0de9a2265e5f14096b188d3e52b25ad3b60e988350455e7"
+    },
+    {
+      "path": "platform/packages/dns-common/engine.sh",
+      "sha256": "f30b3ed1af648018a4634545b277dea0e9d0a75b7feca53f36ffe1ec54cdc0c4"
+    },
+    {
+      "path": "platform/packages/dns-common/go.mod",
+      "sha256": "cd139100ff16ecd0ff6eb29068352991eb8988fa35f9fe97da7e74fddd35202b"
+    },
+    {
+      "path": "platform/packages/dns-common/go.sum",
+      "sha256": "a38fa14949c53bfb0e902553f2426ec9a48d26ba40f96db676430180ca9e985c"
+    },
+    {
+      "path": "platform/packages/dns-common/main.go",
+      "sha256": "54a709afb5f4581de4cdba9e622fe4b7649ae1c82f629f0ce8569566800ae081"
+    },
+    {
+      "path": "platform/packages/dns-common/probe.go",
+      "sha256": "a2e792f88a2f369522d607fdf38648156027fde61ca3c469d8cd12ac1b76ef42"
+    },
+    {
+      "path": "platform/packages/dns-common/probe.js",
+      "sha256": "1dac731a2171b45da62f6c1341737b1625684b1730290c9cf4c9574ded6de2bb"
+    },
+    {
+      "path": "platform/packages/dns-common/profile.go",
+      "sha256": "350370028c896fa5eac75898133ab5bf74d0e871e64e58254e96f036a5e7b7b1"
+    },
+    {
+      "path": "platform/packages/dns-common/profile_page.mjs",
+      "sha256": "480102c72e68be667cb86c4eedb3c59882d1e111c7bdf76ca355e5ed26e50941"
+    },
+    {
+      "path": "platform/packages/dns-common/profile_test.go",
+      "sha256": "eacd1d22fa6bec0c2a188ccbe98f6d09876cf8924880732fd804c4cfe000ea70"
+    },
+    {
+      "path": "platform/packages/dns-common/test.py",
+      "sha256": "babbe3a0b44cff0f71c75c44918550ad4eeb2f552947cf207e1c2154819ea08f"
+    },
+    {
+      "path": "platform/packages/dns-common/test_listeners.py",
+      "sha256": "5ce39f88b886a5ea6a94c92f2c81d48fe5c86104ab3400377d152adacd61f134"
+    },
+    {
+      "path": "platform/packages/dns-common/testdata/responder.go",
+      "sha256": "e37e8a261c050e96fb963eda4585db107008b9df18813ed4618e89c56906fc85"
+    },
+    {
+      "path": "platform/packages/dnscrypt/manifest.json",
+      "sha256": "6bd9c573da0c9336d3762a3d2a1c426086c2e3fe336ae94d5141996b46142aa6"
+    },
+    {
+      "path": "platform/packages/dnscrypt/page.js",
+      "sha256": "423fc0db4813413c7b2110d16e3f3a9996004a06f1559b61a028ab642c27d7f3"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/.gitattributes",
+      "sha256": "5c7edb5e41d25558404e2596649be4d77f650abf180e8d04f74890542bdd2acb"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/LICENSE",
+      "sha256": "bf4c839571526fb831ab2c693f8b51e00c3fd894ffc1da44439a001921d7a8d6"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/SOURCE.json",
+      "sha256": "33aeaef88b31be51c22db601dc8be7f359f8918952b972fdbb45c2af0d9430ce"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/minisign.pub",
+      "sha256": "d0da7d1a3369f017d52757bf4db12362e4cb600ed61ad2b4600e3e9331ba96a2"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/odoh-relays.md",
+      "sha256": "f4718be434cc838e929aa10d4f3cb18d645f8ae4bcfa09ba3f88c4906cd70652"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/odoh-relays.md.minisig",
+      "sha256": "aaecd93ddc84beb97bf7544a211dc38cabab018bba81c8e65665f29c4de0197d"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/odoh-servers.md",
+      "sha256": "41ad467b4674fe8dbaa583f6beb99a1cb6676e383d1f411f9bacbf751a650400"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/odoh-servers.md.minisig",
+      "sha256": "c49166c5b488a43f95e18f02415a3e69a975d5a9071ec4603fa21f39b8f97ef3"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/public-resolvers.md",
+      "sha256": "4ff3b79526558c4f38e76d1eda8d996fb892cad9c505433e254bf41d5fce8e2c"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/public-resolvers.md.minisig",
+      "sha256": "a82951bca57184c0f3ca69e73ac2b4ba1a33bec2d01c25b9fbe4c4ebaaabd8c7"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/relays.md",
+      "sha256": "a11e635f7593cd04488c9d47dfd80b577aee94a2cf93b2659a25582d2bb4ed1a"
+    },
+    {
+      "path": "platform/packages/dnscrypt/resolvers/relays.md.minisig",
+      "sha256": "e3dae1ac3f7d22401577be9c38be861b4e5316faabbd22ea7e979844b6a2c58d"
+    },
+    {
+      "path": "platform/packages/doh/manifest.json",
+      "sha256": "263d794c148fc6a8f8c3b750d350b4967daa6e389fb110ca4c09e1fbfd0fcd4f"
+    },
+    {
+      "path": "platform/packages/doh/page.js",
+      "sha256": "07966cbed32612e52cab489af5894bb43f917f28998b8e7110ff5b450ceb8f09"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/config.go",
+      "sha256": "1e369db226e1103db599bd6aa49796fc96687339242081923d9c2fc8c206a69f"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/config_test.go",
+      "sha256": "58b147c391faf21ffec274edd3a0f63e98301598d63ab05edeb2cde70168bee3"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/dns.go",
+      "sha256": "0c6d7669b6ea3b0466a812f78247ad3c0180519d65f9ff94c73b35097b1a3bd9"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/feeds.go",
+      "sha256": "7b7135f69e400ce0832766ac479e27c910164b9577cdcd7e6e8caffd3edfc479"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/generate.go",
+      "sha256": "c4c4382179c96fe0614660f81fbbdc0d8e69a90d86e5143bbcfb55f297dd2f04"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/generate_test.go",
+      "sha256": "3faa40e8fec295572212653f56133955a2f8dc24e94cdc8a9570b5cefedd7d3d"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/go.mod",
+      "sha256": "dedd98cd6c4bfd5850bc3812eb2b0cdaa942d66581caec309900b9378143775b"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/lifecycle.go",
+      "sha256": "5aa5bab3ac9d08c865e8d39916aa38ab406480f75c968f76a855eb521cc6ffda"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/main.go",
+      "sha256": "d2dc4f6f6a6f306e8b9e2cd9526590bb27c20ba4b9239fb6be104d44d11da6bb"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/managed_routes.go",
+      "sha256": "ffa634592b271d360b210c39411e2b78bf4d3b4eaeebee4ebdb6cf74ed36729f"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/netshift.go",
+      "sha256": "461977fcd63691a2eaa1322d961fa425ecdf750362f39b49bf1a0c56728c4026"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/policy.go",
+      "sha256": "f29d46336cdea1b096c96130bb9943abd6f0de278d7bfd4d9122a8ebc88bc917"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/policy_test.go",
+      "sha256": "92bf0db315460d667e58a5c1d5c796d3b999cbc5805c6550993476697914dfaa"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/prepare.go",
+      "sha256": "a0522bc43c8d1f182a0a8306d4a8b3b6e0269de91b3ed7b175cd952a8635f12a"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/profiles.go",
+      "sha256": "c4d202539a76627d01f52a93cb9197494e748f3da4dc94851c807b419de712be"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/routing.go",
+      "sha256": "7b2bd214cd430b728a09cec561856cb2bf2b5e41f0222b5b48f02234ae7143b5"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/rpc.go",
+      "sha256": "2f03671763f0721e3d3735aed87fdb86e3d80d4d63a2a1c8b25a99a58cb23762"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/sections_rpc.go",
+      "sha256": "2b8d154c0a294712b70b79105f1e5a747d5e8a655af79e8617c6200bba7ac227"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/storage_test.go",
+      "sha256": "6980a336e7332cf67e6e6469655bf6edcd93e12ec007692411cb22b17cb6c6df"
+    },
+    {
+      "path": "platform/packages/forkozz/adapter/tunnel_filter.go",
+      "sha256": "4771f62a460de40dff5bb98e5bf8957814601543ba81cad068d4b6ba10437808"
+    },
+    {
+      "path": "platform/packages/forkozz/build.py",
+      "sha256": "e38054e448bf5847f807553d1bd651d9b480cd35108907d06340aa2a34548895"
+    },
+    {
+      "path": "platform/packages/forkozz/generator.sh",
+      "sha256": "3d4c03be47c1734b4ae4489b464b9088147af48f77f281168ad92ee4b83d2012"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/compose.go",
+      "sha256": "22e021006c32c4d95054bdee5808064198a5d13e91395be9c032d50de30d43bc"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/domain_list.go",
+      "sha256": "b171e03c68ca386da9faaf7c30b5e6f8f85d5965f6887bde0c44a9466d27a6a2"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/domain_list_test.go",
+      "sha256": "74f5eeea6a447f1c41eebf4f27e7f209888cc3382da8bfc9e1a793f93d223077"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/go.mod",
+      "sha256": "5abb3f72cefb613d00dd88ccbcec411e56d17463964fb1a2feee3144a703e1ff"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/go.sum",
+      "sha256": "ff6dac09ab3f5857925f01c0336e5c9499120ef2f3e7050ec60f55e39a408fec"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/main.go",
+      "sha256": "c401fac56034f54ff25c4d786a2a023cf9288488dc7f184b07c19aa4ba6841de"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/mihomo.go",
+      "sha256": "6374d694ba0d01f49f59318657ccb2a4315cf89155133bc3d693e1acb256b124"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/mihomo_test.go",
+      "sha256": "ae73da5d11844ad1808f02c5e510fdf82859d7e8c57622c1cb547386ee2d1d72"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/mihomo_wg.go",
+      "sha256": "25ce89000a3ca60d7fa9666b0e66622b241dd9493f2c91e04b666408fff72956"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/mihomo_wg_test.go",
+      "sha256": "60efcaa77bb0a66919fcac3b8b5907c6316a1332b3867efb30e8e46b0769fc00"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/route.go",
+      "sha256": "130367bd1b6fa00748df98eefb681fa6fed241f992f8b71709d796ca69bcbee3"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/route_test.go",
+      "sha256": "4a3900e8a70de15161a0b0bc3f36aaf4559def279ab41887cc91295b2293b17f"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/sections.go",
+      "sha256": "e81b4218358a7ca1fd725bd35b78d90dafbd5df1d3a66dc67da66242a2f1aa87"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/sections_edit.go",
+      "sha256": "c33e0ccf23524ea85d797020eb9b037c9a61f37018f5e31caceb8526dad5436f"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/sections_groups.go",
+      "sha256": "fffd8bae13d866fbba7a07cc266402167157867a372008dcfa4590eb270b2b22"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/sections_local.go",
+      "sha256": "7e763fc3751b068120dfeec3d5e2d31c8f1835c04f6de0676680efefb0c12e68"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/steer_catalog.go",
+      "sha256": "4640e445926d9fb35a145628df11798721a1777f443a840cf0fc1e5a8e42294a"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/steer_catalog_test.go",
+      "sha256": "b565958508945335eaa9e0282b0d5393db21737da5fee2153824e9bf35c033d0"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/warp.go",
+      "sha256": "6cb048ae410a23243c4b1a0c6451df6fca17be3ecb9d3c273f540df61b7c53bb"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/warp_test.go",
+      "sha256": "0c3b7cede9a3a7ed9c7cafe345371b6ea9bfdda151965e65b34472d9969314b5"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/wireguard.go",
+      "sha256": "984e4f1aee7080401a2ec77cc739c89e2be7c189c8761ae21dbb1ba7c0cfc6b6"
+    },
+    {
+      "path": "platform/packages/forkozz/importer/wireguard_test.go",
+      "sha256": "0502668850e461be50b7efe85cf4e216b15000f9f81d520285f686994fea476a"
+    },
+    {
+      "path": "platform/packages/forkozz/manifest.json",
+      "sha256": "18f63208bd7965bd0d6067a980b75b67152162459066928ffc9508326c5865e6"
+    },
+    {
+      "path": "platform/packages/forkozz/native/build.sh",
+      "sha256": "d9f62e7330ea0017418281cbf0b1fefde7dd18e518df69dba4f1085cddc34497"
+    },
+    {
+      "path": "platform/packages/forkozz/netshift.sh",
+      "sha256": "4aa946403bbdebd17072a0ae9e022e982d7e8b9b7e7aa4138ed63fff89868d01"
+    },
+    {
+      "path": "platform/packages/forkozz/page.js",
+      "sha256": "7b653fb4b0389a61bee4a2d669b42944fd0346cef757ac9b0eadd61c2af2e9fe"
+    },
+    {
+      "path": "platform/packages/forkozz/prepare.py",
+      "sha256": "db31c9448c4ffadecd878969821b47ff9a0468b523d638490565d98f33aa87c2"
+    },
+    {
+      "path": "platform/packages/forkozz/tests/dnsprobe/main.go",
+      "sha256": "f08e42c5af4895b6d6e19e8456a516bda4b902e5f8edb51ace5705f567533f34"
+    },
+    {
+      "path": "platform/packages/forkozz/tests/fixture.json",
+      "sha256": "0f322b55edb50d7ea8bbdca475e16e7d07e948080a84778e1576ad8e98227ed6"
+    },
+    {
+      "path": "platform/packages/forkozz/tests/traffic.py",
+      "sha256": "c69e47cd0161d903aebcc9ebef09b82fc6aff32a69270f06f1d93069b73a589c"
+    },
+    {
+      "path": "platform/packages/forkozz/tests/tun-check.json",
+      "sha256": "1445a8c7b0549289f730a0f7fb42b525b075b648219b1882fa60e9321c2091af"
+    },
+    {
+      "path": "platform/packages/forkozz/view.py",
+      "sha256": "0aecef14c34923c8a42798516a26266985da41dfa62476a89270acdf254dab40"
+    },
+    {
+      "path": "platform/packages/mixomo/adapter/editor.go",
+      "sha256": "48ae9243d2af52d98125492fdf0747faabda854d191ab4f898d08522683272eb"
+    },
+    {
+      "path": "platform/packages/mixomo/adapter/go.mod",
+      "sha256": "6453c2d65ea757157a487ae1667fd74d0345568cd8922ea986d0e7b663b6da6d"
+    },
+    {
+      "path": "platform/packages/mixomo/adapter/go.sum",
+      "sha256": "1336a5057312d611f63b9c69443c0d4ba8a8274921efcbdde08f46da302413f7"
+    },
+    {
+      "path": "platform/packages/mixomo/adapter/main.go",
+      "sha256": "e6604b8001796cb2c035a286716764585aebb07540f7997bfcb4f9af08b62af8"
+    },
+    {
+      "path": "platform/packages/mixomo/adapter/main_test.go",
+      "sha256": "cb3fddd94dd00daaf76be49800d627db0691f065c41b0e86a7dfa54607db1332"
+    },
+    {
+      "path": "platform/packages/mixomo/adapter/warp.go",
+      "sha256": "611b29046000565ff06078245a359f4b9fe80e217522b952e54cf1fb5c6fe3bf"
+    },
+    {
+      "path": "platform/packages/mixomo/build.py",
+      "sha256": "1ca76d9d2a72e3f8d584b36fd277867c4f02fca73dd3f1359b1fdc3c861cb91c"
+    },
+    {
+      "path": "platform/packages/mixomo/generate.sh",
+      "sha256": "c82892b6ca889070f65e5bd8a1e6927119c0c76c56cc19764c89f7da6c48c1c2"
+    },
+    {
+      "path": "platform/packages/mixomo/manifest.json",
+      "sha256": "bb81661dda3dc7ae04bd7d425bb9e5892c3ddf44cea6bc96f035cb335d7715c8"
+    },
+    {
+      "path": "platform/packages/mixomo/package.py",
+      "sha256": "8a4d34d5ce4f2e85ce94eabec73751b5e52bbaea91f2944312435d2ab6eab1fb"
+    },
+    {
+      "path": "platform/packages/mixomo/page.js",
+      "sha256": "c2fb8577c4d8981bfddd510be1c60ff239d014c89c41142a07e4fae3a1182f67"
+    },
+    {
+      "path": "platform/packages/mixomo/prepare.py",
+      "sha256": "f9226e3ce69f98698ef30d087fad7a86b62bfc9e677fd52c0eb940b686291d5c"
+    },
+    {
+      "path": "platform/packages/mixomo/test_editor.py",
+      "sha256": "6410605549c1beeb5541c195f32c7281a29e533f03953777b7499cd2e49a0b3a"
+    },
+    {
+      "path": "platform/packages/mixomo/test_warp.py",
+      "sha256": "c00143b72f8da7bcf40726c34bab1c3afc4a5ae801490078e48aa05cd6d1d398"
+    },
+    {
+      "path": "platform/packages/mixomo/verify_runtime.py",
+      "sha256": "de6d33b7f646501d843f55ea000fb73593cd01bfa1a529902063e4faf84c6dbb"
+    },
+    {
+      "path": "platform/packages/mixomo/warp.sh",
+      "sha256": "f35898875e2bad284ecdea809a667fd7b4ea3e5076e57b5bf777d5fc47d13a81"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/apps.go",
+      "sha256": "8f245184923659cc05621cd6cf88b113ef9914a2ca71374800e179e67d104eff"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/apps_test.go",
+      "sha256": "516b45c06b65ae20ba8fe827bd178a1701f3ec8e23f2e622ed052c84917e1b48"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/errors.go",
+      "sha256": "4f1305caa48c98dada774e6ca883950fae0450681d834603985f0900fd44563c"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/errors_test.go",
+      "sha256": "2f9194f7e563b0b6fbe33f45f7a70feaf38b5400d3ec588421689a69c4c29fb0"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/group.go",
+      "sha256": "14f69e2b25cf1d813651936192ff5bb68b4ff771f4efe9d9daec54c160352335"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/group_test.go",
+      "sha256": "527647849670e28505708564cf2cc9794906f3e0b7072eaab40ecaa281ee88ec"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/https_test.go",
+      "sha256": "1c326f1647cabcc157d9c0d79e1602d621fb68b6fcab828166d42030874e2c2c"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/journal.go",
+      "sha256": "c9f3f598ea29d831f9e9a138f8b279d2704944a9e1a29228be3b454cc2fc8ca7"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/journal_lifecycle_test.go",
+      "sha256": "c39a957f19e31a083f6c8e7900393f64478d5a286d7d437b50884208bc240211"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/journal_test.go",
+      "sha256": "79cf9774d8533ec70c2cdca3328ed337c22b5134a8d134c51ef987ca88db01f5"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/kernel_routes.go",
+      "sha256": "dac28544679a642db4a582624f4c3eb39a1df8be6740583c4d77f8ebbe3f0939"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/kernel_routes_test.go",
+      "sha256": "e553eeb7c4e22f22d0cf3d4b914065d7063988f145583ebf332132eec97f5f53"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/kernel_rules.go",
+      "sha256": "0dc3bee9bf4077052ba438c27b062b8caf939a9ca8132981521a5e10972faab8"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/kernel_rules_test.go",
+      "sha256": "802f8d71257d78c3959e6e44e997d9ad7534dec7c7b82684b16f0332e8c6600f"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/launcher_test.go",
+      "sha256": "8511fe6cc68262d28577ff73688512108d2d901716920340e6b3ab53df894e7b"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/lifecycle.go",
+      "sha256": "10cf166e9734e16c3cbe66d68ea0df6bb25addb389bc260decf300e4a86d0035"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/lifecycle_test.go",
+      "sha256": "accc162cd72144102eef0f117111665e60d5c05cf959435d107cd2f67880ee3b"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/main.go",
+      "sha256": "8804d8508810113998ce63e4d77a3dee0e5bc47bfd92b92579fd7e34bdb7c11d"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/main_test.go",
+      "sha256": "ab5eaa83f494b8b35e05931291ee57e729ded20fc58147a2ce327f88d208bf38"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/ownership.go",
+      "sha256": "7b19d6ffed66a0f4612a4cf5146b55ca7c385f96f98837ec3f40e1f7ff9a21f0"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/policy.go",
+      "sha256": "4513a39f2fa4f69b141ba1e91edbd46831f026bfa6880f6f218d203f504a9c82"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/policy_test.go",
+      "sha256": "1c97aecaaa69b6cd0c6cb22350f8ca7c023d6f33d37efe60d4ea0c7cfbb75b14"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/probe.go",
+      "sha256": "2ce040dc11bb99b4e5f4353422a5ae48106f8465060bcc6ef3cbde6c15fa058d"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/probe_test.go",
+      "sha256": "f3e16feec4a5537ce452adcaa2f3c48bd4b23f1c5fe3ad640ecf72df9ed700aa"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/readiness.go",
+      "sha256": "8edb439a9f70213ad498f76a539e0041766f7eec9ce6e3e9cb3f51a8deebaa3e"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/readiness_test.go",
+      "sha256": "328ba78bf4b0eda00f49df6f8a7fae35e688fbaeb201db44180f44f42781b512"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/route_journal.go",
+      "sha256": "6f7ca706880e487bb417147edfbda67ac2832c0a2d88af1ecc6d11b315b5cc78"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/route_plan.go",
+      "sha256": "2f9d196ec6051f166ffce4a5c78842f9662308f3428a8eca42de0991d5f24abf"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/route_plan_test.go",
+      "sha256": "234f2746bbe67cc5801c66ee2476c7a6177bc5dd6a8237babd6541e43beb8df4"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/testdata/transit.json",
+      "sha256": "687b7427e227470f2841c69415510621fba08205ecd6d6f193e2a85762a915c6"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/transit_test.go",
+      "sha256": "91d6aa94130f4ec1c0cd446bec95520ec6a608254bb61f1619845439496c9f84"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/transport.go",
+      "sha256": "d235c4398b425672da47e0cb1b7edaabf5c83424c5b146bb39fbff9c44c4306b"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/tun_owner.go",
+      "sha256": "274bce34c2ef4ba33c5e7164a4e77f26f9615c4810c807f814468ab6a4ed8cea"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/tun_owner_test.go",
+      "sha256": "b75e6f73360e467a941f5f173e2e9d3e1d722b0de4016c8aa6f3ba6f1c774575"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/tun_probe_test.go",
+      "sha256": "709c5ecc580971d1c38484116403cd09426b7b2f02ba3671cfb7bd0a127e7cc3"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/worker.go",
+      "sha256": "f0c0d7d777827abdcdc1414d6a72378f9f41305cbc29d6ae19e65a6582f93999"
+    },
+    {
+      "path": "platform/packages/podkoplite/adapter/worker_test.go",
+      "sha256": "d2da55fd3fc7a4f49770b6a6feb8ddd3692c0e6e4a081d5bf563583b999f1263"
+    },
+    {
+      "path": "platform/packages/podkoplite/build.py",
+      "sha256": "71d4ab33b72760abc07bc4322a0f9623dc34c96604dc3f697612efc1fe8708ec"
+    },
+    {
+      "path": "platform/packages/podkoplite/exclusive_tun.py",
+      "sha256": "619286c82f6ba49f64a74a3e4bf31628ab0d3821ca6f043598348fb6d10769e2"
+    },
+    {
+      "path": "platform/packages/podkoplite/manifest.json",
+      "sha256": "63b7e4eb5203037cc8aeaf3370102e5ba68b582c52ab6d5d7ff4ea47c0c9d2e7"
+    },
+    {
+      "path": "platform/packages/podkoplite/page.js",
+      "sha256": "f80c56ef9e87a0a4b3ed139c2f5950ddb5a4f40244c27e0ed5a2401c1550517f"
+    },
+    {
+      "path": "platform/packages/podkoplite/prepare.py",
+      "sha256": "b67662f417ca605b9feb84288db73d61e7fd8e8e1910c178ac40eb80e233cf12"
+    },
+    {
+      "path": "platform/packages/podkoplite/test_build_options.py",
+      "sha256": "bdf69daed42180bffc6f9be317deab9f15d5ee048d2aec8d9cb38cb425af45a0"
+    },
+    {
+      "path": "platform/packages/podkoplite/test_exclusive_tun.py",
+      "sha256": "47861bf771eb88f9a81b6c21b64c343c53bb92b9ba35d0c9349b41a0ffe8dd18"
+    },
+    {
+      "path": "platform/packages/podkoplite/tests/page.mjs",
+      "sha256": "f2140a781cff4f4ad57173632b7907899c02e2e4aa08c2fcfb2b3b8309c7191d"
+    },
+    {
+      "path": "platform/packages/tgws/control.sh",
+      "sha256": "c288a9657cfe13e18c28926734daf2cf178856aa01f58b470da7669d5d7a4122"
+    },
+    {
+      "path": "platform/packages/tgws/lan/apps.go",
+      "sha256": "e2944240fdb7d1d0bbcdf82e8004999685c332a138acdcf877a8a4c84b14c690"
+    },
+    {
+      "path": "platform/packages/tgws/lan/apps_test.go",
+      "sha256": "86498a3ddadfc94e5bcc25939d593d9399d179df3637a74c860c7ef004d9387f"
+    },
+    {
+      "path": "platform/packages/tgws/lan/candidates.go",
+      "sha256": "9b636c3c40f32adfd9102af6ace0fa0146efe076d31af942f2c0c5d84883103f"
+    },
+    {
+      "path": "platform/packages/tgws/lan/candidates_test.go",
+      "sha256": "1bb617d6a81ab8a2864a60753402575e2d0b2ec1920d18714cdda3a553fbfed7"
+    },
+    {
+      "path": "platform/packages/tgws/lan/go.mod",
+      "sha256": "f48b09a617e2783a3c6c974b6b00bd302230b02f99934bf9faa0c2eccac34648"
+    },
+    {
+      "path": "platform/packages/tgws/lan/main.go",
+      "sha256": "c996ff1625b6f979b00c80056136955684a4752aa900fa57fa927a6f8c855785"
+    },
+    {
+      "path": "platform/packages/tgws/lan/main_test.go",
+      "sha256": "037530c0c5521d0104725dccd03ec9b0dc66b21c8ef32c33049985f13721b50d"
+    },
+    {
+      "path": "platform/packages/tgws/lan/owner.go",
+      "sha256": "3be3268559ffe1b1d9eaaf0ad6eb3b174738bb2eea95e7828433c79e4f3f1009"
+    },
+    {
+      "path": "platform/packages/tgws/lan/owner_test.go",
+      "sha256": "7bba719fc96580bab6f814f63934c148759630e65fa607165e09bcfba436d738"
+    },
+    {
+      "path": "platform/packages/tgws/manifest.json",
+      "sha256": "ed9c905651eb30aca56f321963a4514742d0e2a6aa4f6572f7c5da16ebba9c0c"
+    },
+    {
+      "path": "platform/packages/tgws/page.js",
+      "sha256": "a7abab7d874a427ff432022f23907969fc5bd45271da082c6c9c878128fa811d"
+    },
+    {
+      "path": "platform/packages/tgws/prepare.py",
+      "sha256": "891ec6433aed259b0966785417cf04f8e2a80f891074a498d62d2bf6d421f880"
+    },
+    {
+      "path": "platform/packages/tgws/test.py",
+      "sha256": "4931391b3980680e80b3e2cb53844e0f1e661fb57e8a01f1baefef63ed1f5cb1"
+    },
+    {
+      "path": "platform/packages/tgws/tests/apps_page.mjs",
+      "sha256": "630d7112397d044a28bbdb7bb9363990c8941cc0b31733c54ba09f32efaafc1c"
+    },
+    {
+      "path": "platform/packages/tgws/tests/cmd/originaldst/main.go",
+      "sha256": "8f0bfa2b9993735a744be7a0805e1f675c1697ea7b7a5d4ede19dce0bf9f5c61"
+    },
+    {
+      "path": "platform/packages/tgws/tests/cmd/worker/main.go",
+      "sha256": "8ca9ed54032f7bf511b1c57e9d4e468d70826f14ce287d8370c3f200a1b33e06"
+    },
+    {
+      "path": "platform/packages/tgws/tests/controller_linux.go",
+      "sha256": "185f36445fcc477100600d759549ab01cfc6a0f0b2df0b31f40eb1e22ac65a68"
+    },
+    {
+      "path": "platform/packages/tgws/tests/controller_linux_test.go",
+      "sha256": "77a39d576eb2b32decc08be704af2d385e7c95945a00436931ae62a62abcc737"
+    },
+    {
+      "path": "platform/packages/tgws/tests/go.mod",
+      "sha256": "01ad5ec1e5f3a587008c15c4c48a5659ca3c94f3db779d30b31b0f8d97b2a06f"
+    },
+    {
+      "path": "platform/packages/tgws/tests/go.sum",
+      "sha256": "e8f2419ca7c4e1748a8e5b591c2d262439a0a6e9c38330fdab5c4489423b0cf0"
+    },
+    {
+      "path": "platform/packages/tgws/tests/inventory.go",
+      "sha256": "3fcf3416292c5f330e6a6484330e2a844ad4c5130d7e4a5c805b2301e474f318"
+    },
+    {
+      "path": "platform/packages/tgws/tests/inventory_test.go",
+      "sha256": "a1cb26b47371a69e45ed3fc93361dd3cdc8135e9327334cd87b8206e1d232c2b"
+    },
+    {
+      "path": "platform/packages/tgws/tests/nat_linux.go",
+      "sha256": "3879be9ce652f1199983373ebb35bfa59bbe55fbbd9ec589ea21a8d6294d5c16"
+    },
+    {
+      "path": "platform/packages/tgws/tests/nat_linux_test.go",
+      "sha256": "252204ccd4297cfdf69e846e8f6a02d13610b70af7fb12fa898f426cc9ebe481"
+    },
+    {
+      "path": "platform/packages/tgws/tests/original_linux.go",
+      "sha256": "b7c6e8559f58dbf2180ddb61768e466a4540424ce12c9e3ec4609b2a085f207b"
+    },
+    {
+      "path": "platform/packages/tgws/tests/original_linux_test.go",
+      "sha256": "b8229498675ec15753d92aa43cb134ec76abff6a97334a782f04157c38eff63d"
+    },
+    {
+      "path": "platform/packages/tgws/tests/ranges_generated.go",
+      "sha256": "0af762b8e65b81258591e92083af08da666952b47675c031c9bebcd8a9cd8dbb"
+    },
+    {
+      "path": "platform/packages/tgws/tests/ranges_test.go",
+      "sha256": "9ba831edba882149f92f0fa16780cbc9b771deeb510ad7812f5d582f92e98677"
+    },
+    {
+      "path": "platform/packages/tgws/tests/readiness_linux.go",
+      "sha256": "c1e96aa1592ea840a3370c1c5926925aa247ff218db0fa3fc4cd048cb7bf8e3f"
+    },
+    {
+      "path": "platform/packages/tgws/tests/readiness_linux_test.go",
+      "sha256": "de6723b7525110c81d648096284ca6456614e58ef1b74391fd9bb9aaf9e0bd1d"
+    },
+    {
+      "path": "platform/packages/tgws/tests/resource_linux.go",
+      "sha256": "33d1ed97023c47e82be5ecfcd46216403c67c9e81f8dc294207dacb926dc1364"
+    },
+    {
+      "path": "platform/packages/tgws/tests/resource_linux_test.go",
+      "sha256": "a35c1a747ab0feb71ec0d63ad1b6c1374afa35bff9d368aacebacb585d8569c9"
+    },
+    {
+      "path": "platform/packages/tgws/tests/selection_linux.go",
+      "sha256": "6db464102f1a6647cf34d221e06675f17fc538386825d4b2f7532401e53838a9"
+    },
+    {
+      "path": "platform/packages/tgws/tests/selection_linux_test.go",
+      "sha256": "0bc51bc55d986b07328fd82fcb75e31f3e58e256a0d8e8409576eb950558c937"
+    },
+    {
+      "path": "platform/packages/tgws/tests/service_resource_test.go",
+      "sha256": "f84b6f3aa48fbfd9ff0f188de768b971f833d730a0490edfe299713d0068b62e"
+    },
+    {
+      "path": "platform/packages/tgws/tests/socket_linux.go",
+      "sha256": "baa661885bae086459434840552847f961e3d735e5db6d50bdf39468ec27345d"
+    },
+    {
+      "path": "platform/packages/tgws/tests/socket_linux_test.go",
+      "sha256": "766d503527cb7765b4a426c97e4c8211e13e2a92bb965de7e527242b63cf6552"
+    },
+    {
+      "path": "platform/packages/tgws/tests/sync_ranges.py",
+      "sha256": "459430d1a22cb925412d7b9534567afae4bbb7e990b05a977039a3140dc52f18"
+    },
+    {
+      "path": "platform/packages/tgws/tests/transport.go",
+      "sha256": "1e2b07abbcdd10c577221aaba6a1230e62c4f22b111d753fe1e2b886c9a13ae0"
+    },
+    {
+      "path": "platform/packages/tgws/tests/transport_test.go",
+      "sha256": "e90eaa8e9944ff204cbc4ca48041624901af4f7ff81fc7c8bca2f6c339abd106"
+    },
+    {
+      "path": "platform/packages/tgws/tests/worker_launcher_linux_test.go",
+      "sha256": "8cd6f14aff89464be6f877dd6eae5366447d92862f88336b2dd83c9c4d502f2b"
+    },
+    {
+      "path": "platform/packages/tgws/tests/worker_linux.go",
+      "sha256": "eb67558c6e81b2b65e3ace38aad642b883f12fd25399278fef6327e06eb05d90"
+    },
+    {
+      "path": "platform/packages/tgws/tests/worker_linux_test.go",
+      "sha256": "c9efcc490a1f83dc9b747324c8432225b8d9a58521d3947a85b996250a22efce"
+    },
+    {
+      "path": "platform/packages/zapret/adapter/go.mod",
+      "sha256": "4a3abc3ea6b02408796d7ac552526ee7a9058feb1bc1e16f229b83e1903a749e"
+    },
+    {
+      "path": "platform/packages/zapret/adapter/jobs.go",
+      "sha256": "1bb285a28158818c32ae609e77f86d360a808c9e5778cd2c160468424b4452e0"
+    },
+    {
+      "path": "platform/packages/zapret/adapter/lists.go",
+      "sha256": "4d4f94a7c45c4bbbb568ff34ab9d39bc745f04da88f6213b14c8fabb5aaeb7de"
+    },
+    {
+      "path": "platform/packages/zapret/adapter/main.go",
+      "sha256": "0552ee79aafd2c110f57796dc88f3ad404dc4dbce2176c6558b10365f66bc54d"
+    },
+    {
+      "path": "platform/packages/zapret/adapter/strategy.go",
+      "sha256": "b5f40869f5c5f84e5dccb2c9e3e4974407970b36883d0a3130e9e16918b18da4"
+    },
+    {
+      "path": "platform/packages/zapret/adapter/strategy_test.go",
+      "sha256": "6bad9871f5cdf4bcc3f55888ec8e0d7b353e5c67610618b6841d444176dc830b"
+    },
+    {
+      "path": "platform/packages/zapret/build.py",
+      "sha256": "2a8ded4067687afb2d9b29f2b068660df5e22ac7181a04818a6e55f34550926c"
+    },
+    {
+      "path": "platform/packages/zapret/engine.sh",
+      "sha256": "926ee524b27c747f851ec4404e627067a4ab612a02457b34b9757a4539e243ba"
+    },
+    {
+      "path": "platform/packages/zapret/manifest.json",
+      "sha256": "28490453cb971dcf24efee35e53f66c9048bd3e9a9a10ac893a4c00af9501c40"
+    },
+    {
+      "path": "platform/packages/zapret/page.js",
+      "sha256": "0abfa0a354c80e1bc92d08d14a8bf255b159ce6fcfb4379856f9e573033f8504"
+    },
+    {
+      "path": "platform/packages/zapret/prepare.py",
+      "sha256": "edd02046a25d63502282358b956fa3f96c47ef725acbfd84bb2980e13b238178"
+    },
+    {
+      "path": "platform/packages/zapret/sources.json",
+      "sha256": "28beaf5a725f670c4c19623d996d0f2b122922aa706eaf2be4e95d8a07e2b67e"
+    },
+    {
+      "path": "platform/packages/zapret/tests/lifecycle_test.go",
+      "sha256": "7ec68114edbe35f64a1609591cc9356270ffe5a24e0d884f30a1c8a38433087d"
+    },
+    {
+      "path": "platform/packages/zapret/tests/ui.mjs",
+      "sha256": "2e9cc915539581e8f264c8b84bad4cfc4f9d2183830052ecaecc3f956aa70613"
+    },
+    {
+      "path": "platform/packages/zapret/tests/verify.sh",
+      "sha256": "42f9c137e88f1ffb8eb1bc5136babf1e45c52274255d8735b2f7ee36e1b35d9e"
+    },
+    {
+      "path": "platform/packages/zapret/view.py",
+      "sha256": "9feb6d769e32b16993b4ce8b26035991228b7dbe447c2b174d214a9a9cf6daaf"
+    },
+    {
+      "path": "platform/packages/zapret2/control.go",
+      "sha256": "fbed034a13a4a4bbb059beea944d6e03b791eda69ce21b74de4544c08bdc4b90"
+    },
+    {
+      "path": "platform/packages/zapret2/control_test.go",
+      "sha256": "b4a85c6fe692b195878e8a436170d7137027e2cf370d8ca37118d6d8b77b7fef"
+    },
+    {
+      "path": "platform/packages/zapret2/host.sh",
+      "sha256": "24229b8fe628ca4b8b5309741e940992b1e60e780cd3e6bcc9be90fd5b3b6939"
+    },
+    {
+      "path": "platform/packages/zapret2/lifecycle.py",
+      "sha256": "4d80122c6442126edecb6d774424e9309ef76fd0ef9a8ef38d79edc316dff56e"
+    },
+    {
+      "path": "platform/packages/zapret2/manifest.json",
+      "sha256": "624411b2193a24742c70f80924ca80f9c736e865d247a4d9558795ce4baddff3"
+    },
+    {
+      "path": "platform/packages/zapret2/page.js",
+      "sha256": "855c13a2d0bcf5710fcb4150a38ebdf9dae90d296006c16285b0a8a8c9807c61"
+    },
+    {
+      "path": "platform/packages/zapret2/page.mjs",
+      "sha256": "aeab8964a3e40fc734be30c2a2f576a5c75b0c7d85c7f07bde7ca4c31e6eae32"
+    },
+    {
+      "path": "platform/packages/zapret2/prepare.py",
+      "sha256": "88e0d81a4304d7bc6f8b6a222d24144d12c3dc43e5ed3556298b4102b54b0e17"
+    },
+    {
+      "path": "platform/packages/zapret2/render.sh",
+      "sha256": "0d83a423df2ce8eeb7c0f26e24052c1f8ff0de53a26471ddfe0233a3cd11ea41"
+    },
+    {
+      "path": "platform/packages/zapret2/replace.js",
+      "sha256": "5a38865a06ebaaa4aa29121d60f4cf61e52489a2a4f621ea78d49ff22c975307"
+    },
+    {
+      "path": "platform/packages/zapret2/test.py",
+      "sha256": "91011ae5adc9e124c3fb2981a4f5f55d8d249e65f4120feffc682ab39e62d98a"
+    },
+    {
+      "path": "platform/packages/zapret2/test_editor.py",
+      "sha256": "0c3a4344eac2d9c25a6ef76f7100c1099924f469fb1f5a3c4a01bac3160a04d3"
+    },
+    {
+      "path": "platform/packages/zapret2/test_failures.py",
+      "sha256": "f02e6fbaa9f1dcbdc07f6338564bb250a10d10349f400423cca0d291d6af5100"
+    },
+    {
+      "path": "platform/packages/zapret2/tests/nfqueue.py",
+      "sha256": "b8d1df5b817a8cc25cf0122fa6d431a4fd0bba77f46a02d3d0469ab800e3c97f"
+    },
+    {
+      "path": "platform/packages/zapret2/tests/nfqueue.sh",
+      "sha256": "6efdf8a41f28ab1164c556487ab74a006174a937458acd468442cc5845139c60"
+    },
+    {
+      "path": "platform/procowner/executable.go",
+      "sha256": "f95aac67c9b871e7c13910ffeb957d63dbc40314e5a98d7751c4a25f2ee4dda9"
+    },
+    {
+      "path": "platform/procowner/executable_test.go",
+      "sha256": "bede344b1cea1874b531a20b7190534b3336ac545ae51b11a9dc1a7f0a0a86aa"
+    },
+    {
+      "path": "platform/procowner/go.mod",
+      "sha256": "3ab5f3ef0a834ac290cdf9cce6bcb0dfaae21e1afd2c9053031ecd3fa60ab754"
+    },
+    {
+      "path": "platform/procowner/owner.go",
+      "sha256": "9ada5eb78ea3695bfbf6569f096dc87d8bf33699f135336d0dce59cadfbd973f"
+    },
+    {
+      "path": "platform/procowner/owner_test.go",
+      "sha256": "b483083ffd0715caa2b5b41ac72b1a3023d6651f321205efe742b598b8b45976"
+    },
+    {
+      "path": "platform/tests/capture_log.py",
+      "sha256": "cdc399c8e8d858344a38c4c854dbe8d48f79ddbac80ad20c511ad4baaf7cc83f"
+    },
+    {
+      "path": "platform/tests/device.py",
+      "sha256": "550045c0529b2fb36557401b888618aab57810aaa172041a569d56de7c678c31"
+    },
+    {
+      "path": "platform/tests/fixtures.py",
+      "sha256": "24d25e008f81774d2c91956094a0e9970e85f51c224e993abf7de06f735988e8"
+    },
+    {
+      "path": "platform/tests/local_package.py",
+      "sha256": "7961ea6a2eff2892919e496a03b7c39b5c098ff5a9b5e281c2d9ef8a169de74e"
+    },
+    {
+      "path": "platform/tests/local_page.mjs",
+      "sha256": "a8da14ba42e7498541feffa09aae056753b80df7925f98c478e83235541f05c1"
+    },
+    {
+      "path": "platform/tests/platform_page.mjs",
+      "sha256": "bb1a8d3c94f274c7b29fd616a4d05cd82856652261b68405db15b480cd21829b"
+    },
+    {
+      "path": "platform/tests/prepare_worker_fixture.py",
+      "sha256": "4e90d5b162fe5bb626b8ea131dfdb6ca489c759bd0b36b67f7432a139889ecfd"
+    },
+    {
+      "path": "platform/tests/run_ui.py",
+      "sha256": "e5f568fc4153f076f584fe88660bd97dc0e058bd5b11f8685fe95f70e58f0195"
+    },
+    {
+      "path": "platform/tests/test_capture_log.py",
+      "sha256": "ca9e456c2976c6ac0acb84e942d01e21d31c487ee3f608bfa0691ec7f35f5624"
+    },
+    {
+      "path": "platform/tests/test_run_ui.py",
+      "sha256": "92d08fd35138cc63fb388e4de919d93ea35c5d177700262d89d35e9ab25504b1"
+    },
+    {
+      "path": "platform/tools/build-backend.sh",
+      "sha256": "0f0a37918bd4ce303f415257b9380b65dfbf42ad0cc8acb188bca9379c18035c"
+    },
+    {
+      "path": "platform/tools/build-module.sh",
+      "sha256": "a5e7a4575412a35ae99c4a8f6dd4ea14e89b5d7979caa5feeb1610ef195a0d05"
+    },
+    {
+      "path": "platform/tools/package.py",
+      "sha256": "515ac093f1179717e445992ed053da80cd8e511c281b751252b1de8a530c9051"
+    },
+    {
+      "path": "platform/tools/sync-ui.py",
+      "sha256": "805de3e4244a7aa19838b90b7470538c7efd3b1c68fe8ddeb94f95b908020aee"
+    },
+    {
+      "path": "platform/tools/tg-probe/main.go",
+      "sha256": "0665aa800ef511619bdf9e05c8cbc08adfe245e9468b4ce370f496e418dd83c5"
+    },
+    {
+      "path": "third_party/licenses/StressOzz-LICENSE",
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "third_party/licenses/StressOzz-NOTICE",
+      "sha256": "a6e1784f8a4b9ac166d5f16b0792f065a429855605d87eb5626c1fe4df166bd0"
+    },
+    {
+      "path": "third_party/licenses/TG-WS-Proxy-Rust-LICENSE",
+      "sha256": "161d23808f8995e969bf5ab7c67061e188419faea4ed9769325f8eab04360248"
+    },
+    {
+      "path": "third_party/licenses/DNSCrypt-Proxy-LICENSE",
+      "sha256": "df79be79d89973e01fbcdfff58609e0948b95712354ec8f8c79079d47b92d7cf"
+    }
+  ],
+  "generated": [
+    "README.md",
+    ".gitignore",
+    ".github/workflows/checks.yml",
+    "PUBLICATION_FILES.json"
+  ]
+}
